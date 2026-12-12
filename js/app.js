@@ -10,6 +10,12 @@ function esc(s) {
         .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 }
+function linkify(text) {
+    return esc(text).replace(/(https?:\/\/[^\s<>"']+|www\.[^\s<>"']+)/g, function (m) {
+        var href = /^https?:\/\//i.test(m) ? m : 'https://' + m;
+        return '<a href="' + href + '" target="_blank" rel="noopener noreferrer">' + m + '</a>';
+    });
+}
 function money(n) { return 'HK$' + Math.round(Number(n) || 0).toLocaleString('en-US'); }
 function resolveImg(u) {
     u = String(u == null ? '' : u).trim();
@@ -373,7 +379,7 @@ function renderNewsShow(id) {
     main.innerHTML =
         '<div class="detail-sticky"><div class="all-nav"><a class="back" href="#/news" aria-label="返回">‹</a><h2>公告</h2></div></div>' +
         '<div class="nd-body"><div class="nd-date">' + esc(n.published_at || '') + '</div><h1 class="nd-title">' + esc(n.title) + '</h1>' +
-        '<div class="nd-cover ph">' + cover + '</div><div class="nd-content">' + esc(n.body).replace(/\n/g, '<br>') + '</div></div>';
+        '<div class="nd-cover ph">' + cover + '</div><div class="nd-content">' + linkify(n.body).replace(/\n/g, '<br>') + '</div></div>';
 }
 
 function renderContact() {
