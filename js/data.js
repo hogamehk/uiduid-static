@@ -3052,124 +3052,6 @@ window.SITE = {
       ]
     },
     {
-      "id": 43,
-      "category_id": 3,
-      "slug": "mico",
-      "name": "MICO Live",
-      "description": "MICO Live（國際）代儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由客服代為儲值對應的Coins 金幣。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請保留訂單編號聯絡客服處理。",
-      "guide": "1. 於遊戲內查詢並確認您的角色 UID、角色名稱與所屬伺服器\n2. 結帳時於備註填寫正確的 UID、角色名稱與伺服器資訊\n3. 客服核對資訊無誤後，代為儲值對應的Coins 金幣\n4. 儲值完成後請於遊戲內郵件或餘額頁面查收，交易即完成",
-      "notice": null,
-      "image": "/assets/mico.webp",
-      "type": "mico",
-      "sort_order": 49,
-      "seo_title": "MICO Live 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "MICO Live 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "43 Coins",
-          "price": "3.21",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "88 Coins",
-          "price": "6.50",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "100 Coins",
-          "price": "7.83",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "445 Coins",
-          "price": "32.56",
-          "old_price": null,
-          "sort_order": 3
-        },
-        {
-          "denom": "508 Coins",
-          "price": "39.14",
-          "old_price": null,
-          "sort_order": 4
-        },
-        {
-          "denom": "900 Coins",
-          "price": "65.83",
-          "old_price": null,
-          "sort_order": 5
-        },
-        {
-          "denom": "1,040 Coins",
-          "price": "78.28",
-          "old_price": null,
-          "sort_order": 6
-        },
-        {
-          "denom": "1,810 Coins",
-          "price": "132.29",
-          "old_price": null,
-          "sort_order": 7
-        },
-        {
-          "denom": "2,100 Coins",
-          "price": "156.56",
-          "old_price": null,
-          "sort_order": 8
-        },
-        {
-          "denom": "2,730 Coins",
-          "price": "199.69",
-          "old_price": null,
-          "sort_order": 9
-        },
-        {
-          "denom": "5,330 Coins",
-          "price": "391.40",
-          "old_price": null,
-          "sort_order": 10
-        },
-        {
-          "denom": "5,580 Coins",
-          "price": "408.08",
-          "old_price": null,
-          "sort_order": 11
-        },
-        {
-          "denom": "8,550 Coins",
-          "price": "625.31",
-          "old_price": null,
-          "sort_order": 12
-        },
-        {
-          "denom": "11,100 Coins",
-          "price": "811.77",
-          "old_price": null,
-          "sort_order": 13
-        },
-        {
-          "denom": "22,200 Coins",
-          "price": "1623.55",
-          "old_price": null,
-          "sort_order": 14
-        },
-        {
-          "denom": "33,000 Coins",
-          "price": "2413.40",
-          "old_price": null,
-          "sort_order": 15
-        },
-        {
-          "denom": "55,000 Coins",
-          "price": "4022.07",
-          "old_price": null,
-          "sort_order": 16
-        }
-      ]
-    },
-    {
       "id": 45,
       "category_id": 4,
       "slug": "whiteout",
@@ -3179,7 +3061,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/whiteout.webp",
       "type": "whiteout",
-      "sort_order": 50,
+      "sort_order": 49,
       "seo_title": "寒霜啟示錄 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "寒霜啟示錄 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3255,7 +3137,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/lordrush.webp",
       "type": "lordrush",
-      "sort_order": 51,
+      "sort_order": 50,
       "seo_title": "Lordrush 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Lordrush 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3307,7 +3189,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/gta6.webp",
       "type": "gta6_xbox",
-      "sort_order": 52,
+      "sort_order": 51,
       "seo_title": "Grand Theft Auto VI (XBOX) 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Grand Theft Auto VI (XBOX) 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3335,7 +3217,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/wukong.webp",
       "type": "wukong",
-      "sort_order": 53,
+      "sort_order": 52,
       "seo_title": "Black Myth: Wukong (Steam) 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Black Myth: Wukong (Steam) 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3363,7 +3245,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/phantom.webp",
       "type": "phantom",
-      "sort_order": 54,
+      "sort_order": 53,
       "seo_title": "Phantom Blade Zero (Steam ASIA) 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Phantom Blade Zero (Steam ASIA) 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3391,7 +3273,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/chatgpt.webp",
       "type": "chatgpt",
-      "sort_order": 55,
+      "sort_order": 54,
       "seo_title": "OpenAI ChatGPT 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "OpenAI ChatGPT 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3455,7 +3337,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/aqy.webp",
       "type": "aqy",
-      "sort_order": 56,
+      "sort_order": 55,
       "seo_title": "愛奇藝 (香港) 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "愛奇藝 (香港) 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3519,7 +3401,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/viu.webp",
       "type": "viu",
-      "sort_order": 57,
+      "sort_order": 56,
       "seo_title": "Viu 升級會員 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Viu 升級會員 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3547,7 +3429,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/itunes-hk.webp",
       "type": "itunes_hk",
-      "sort_order": 58,
+      "sort_order": 57,
       "seo_title": "iTunes Gift Card 香港 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "iTunes Gift Card 香港 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3593,7 +3475,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/amazon.webp",
       "type": "amazon_jp",
-      "sort_order": 59,
+      "sort_order": 58,
       "seo_title": "Amazon Gift Card 日本 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Amazon Gift Card 日本 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3645,7 +3527,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/amazon.webp",
       "type": "amazon_us",
-      "sort_order": 60,
+      "sort_order": 59,
       "seo_title": "Amazon Gift Card 美國 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Amazon Gift Card 美國 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3679,7 +3561,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/uber-eats.webp",
       "type": "uber_eats",
-      "sort_order": 61,
+      "sort_order": 60,
       "seo_title": "Uber Eats Gift Card 日本 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Uber Eats Gift Card 日本 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3725,7 +3607,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/crossfire-legends-sea.webp",
       "type": "crossfire_legends",
-      "sort_order": 62,
+      "sort_order": 61,
       "seo_title": "Crossfire: Legends CF幣代儲 東南亞服｜官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Crossfire: Legends（CF幣）東南亞／國際官方客戶端代儲，下單填 Player ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方 Level Infinite 客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3780,694 +3662,6 @@ window.SITE = {
       ]
     },
     {
-      "id": 64,
-      "category_id": 3,
-      "slug": "uplive",
-      "name": "UPlive",
-      "description": "UPlive 直播／語音平台代儲，下單填寫平台帳號 ID，付款後由客服代充到帳。\n僅適用官方客戶端，下單前請核對帳號與所選面額；代儲完成後原則上不予退款。",
-      "guide": "1. 於平台 App 內個人資料頁查看並記下帳號 ID，下單時完整填寫\n2. 選擇所需面額，以港幣完成付款\n3. 客服核對帳號後代充，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
-      "notice": null,
-      "image": "/assets/uplive.webp",
-      "type": "uplive",
-      "sort_order": 63,
-      "seo_title": "UPlive 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "UPlive 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "700鑽石",
-          "price": "140.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "2100鑽石",
-          "price": "405.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "3500鑽石",
-          "price": "670.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "14000鑽石",
-          "price": "2580.00",
-          "old_price": null,
-          "sort_order": 3
-        },
-        {
-          "denom": "35000鑽石",
-          "price": "6450.00",
-          "old_price": null,
-          "sort_order": 4
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "category_id": 3,
-      "slug": "17media",
-      "name": "17Media",
-      "description": "17Media 直播／語音平台代儲，下單填寫平台帳號 ID，付款後由客服代充到帳。\n僅適用官方客戶端，下單前請核對帳號與所選面額；代儲完成後原則上不予退款。",
-      "guide": "1. 於平台 App 內個人資料頁查看並記下帳號 ID，下單時完整填寫\n2. 選擇所需面額，以港幣完成付款\n3. 客服核對帳號後代充，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
-      "notice": null,
-      "image": "/assets/17media.webp",
-      "type": "17media",
-      "sort_order": 64,
-      "seo_title": "17Media 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "17Media 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "330幣",
-          "price": "8.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "1720幣",
-          "price": "38.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "3540幣",
-          "price": "78.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "8550幣",
-          "price": "188.00",
-          "old_price": null,
-          "sort_order": 3
-        },
-        {
-          "denom": "12700幣",
-          "price": "338.00",
-          "old_price": null,
-          "sort_order": 4
-        },
-        {
-          "denom": "15420幣",
-          "price": "338.00",
-          "old_price": null,
-          "sort_order": 5
-        },
-        {
-          "denom": "35980幣",
-          "price": "788.00",
-          "old_price": null,
-          "sort_order": 6
-        },
-        {
-          "denom": "訂閱一個月",
-          "price": "73.00",
-          "old_price": null,
-          "sort_order": 7
-        }
-      ]
-    },
-    {
-      "id": 66,
-      "category_id": 3,
-      "slug": "toki-live",
-      "name": "Toki 你畫我猜語音聊天",
-      "description": "Toki 你畫我猜語音聊天平台代儲，下單填寫平台帳號 ID，付款後由客服代充到帳。\n僅適用官方客戶端，下單前請核對帳號與所選面額；代儲完成後原則上不予退款。",
-      "guide": "1. 於平台 App 內個人資料頁查看並記下帳號 ID，下單時完整填寫\n2. 選擇所需面額，以港幣完成付款\n3. 客服核對帳號後代充，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
-      "notice": null,
-      "image": "/assets/toki-live.webp",
-      "type": "toki",
-      "sort_order": 65,
-      "seo_title": "Toki 你畫我猜語音聊天 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "Toki 你畫我猜語音聊天平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "204鑽石",
-          "price": "40.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "477鑽石",
-          "price": "95.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "682鑽石（送1100積分）",
-          "price": "132.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "1365鑽石（送2525積分）",
-          "price": "255.00",
-          "old_price": null,
-          "sort_order": 3
-        },
-        {
-          "denom": "2730鑽石（送5050積分+全服喇叭）",
-          "price": "505.00",
-          "old_price": null,
-          "sort_order": 4
-        },
-        {
-          "denom": "6825鑽石（稱號+12700積分+喇叭*2）",
-          "price": "1250.00",
-          "old_price": null,
-          "sort_order": 5
-        },
-        {
-          "denom": "6825鑽石（12700積分+喇叭*2）",
-          "price": "1250.00",
-          "old_price": null,
-          "sort_order": 6
-        },
-        {
-          "denom": "6825鑽石（喇叭*2）",
-          "price": "1250.00",
-          "old_price": null,
-          "sort_order": 7
-        }
-      ]
-    },
-    {
-      "id": 67,
-      "category_id": 3,
-      "slug": "yalla-live",
-      "name": "Yalla Live",
-      "description": "Yalla Live 直播／語音平台代儲，下單填寫平台帳號 ID，付款後由客服代充到帳。\n僅適用官方客戶端，下單前請核對帳號與所選面額；代儲完成後原則上不予退款。",
-      "guide": "1. 於平台 App 內個人資料頁查看並記下帳號 ID，下單時完整填寫\n2. 選擇所需面額，以港幣完成付款\n3. 客服核對帳號後代充，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
-      "notice": null,
-      "image": "/assets/yalla-live.webp",
-      "type": "yalla",
-      "sort_order": 66,
-      "seo_title": "Yalla Live 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "Yalla Live 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "2900 Gold",
-          "price": "180.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "5900 Gold",
-          "price": "360.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "12500 Gold",
-          "price": "720.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "39100 Gold（送1300）",
-          "price": "2340.00",
-          "old_price": null,
-          "sort_order": 3
-        },
-        {
-          "denom": "65200 Gold（送200）",
-          "price": "3780.00",
-          "old_price": null,
-          "sort_order": 4
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "category_id": 3,
-      "slug": "miya",
-      "name": "MIYA 遇見好聲音",
-      "description": "MIYA 遇見好聲音直播／語音平台代儲，下單填寫平台帳號 ID，付款後由客服代充到帳。\n僅適用官方客戶端，下單前請核對帳號與所選面額；代儲完成後原則上不予退款。",
-      "guide": "1. 於平台 App 內個人資料頁查看並記下帳號 ID，下單時完整填寫\n2. 選擇所需面額，以港幣完成付款\n3. 客服核對帳號後代充，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
-      "notice": null,
-      "image": "/assets/miya.webp",
-      "type": "miya",
-      "sort_order": 67,
-      "seo_title": "MIYA 遇見好聲音 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "MIYA 遇見好聲音平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "750金幣",
-          "price": "15.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "2250金幣",
-          "price": "40.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "4500金幣",
-          "price": "78.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "6000金幣",
-          "price": "86.00",
-          "old_price": null,
-          "sort_order": 3
-        },
-        {
-          "denom": "7500金幣",
-          "price": "130.00",
-          "old_price": null,
-          "sort_order": 4
-        },
-        {
-          "denom": "15000金幣",
-          "price": "248.00",
-          "old_price": null,
-          "sort_order": 5
-        },
-        {
-          "denom": "49500金幣",
-          "price": "745.00",
-          "old_price": null,
-          "sort_order": 6
-        },
-        {
-          "denom": "60000金幣",
-          "price": "850.00",
-          "old_price": null,
-          "sort_order": 7
-        },
-        {
-          "denom": "82500金幣",
-          "price": "1240.00",
-          "old_price": null,
-          "sort_order": 8
-        },
-        {
-          "denom": "165000金幣",
-          "price": "2480.00",
-          "old_price": null,
-          "sort_order": 9
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "category_id": 3,
-      "slug": "partying",
-      "name": "Partying 伴伴代儲",
-      "description": "Partying 伴伴直播／語音平台代儲，下單填寫平台帳號 ID，付款後由客服代充到帳。\n僅適用官方客戶端，下單前請核對帳號與所選面額；代儲完成後原則上不予退款。",
-      "guide": "1. 於平台 App 內個人資料頁查看並記下帳號 ID，下單時完整填寫\n2. 選擇所需面額，以港幣完成付款\n3. 客服核對帳號後代充，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
-      "notice": null,
-      "image": "/assets/partying.webp",
-      "type": "partying",
-      "sort_order": 68,
-      "seo_title": "Partying 伴伴代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "Partying 伴伴平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "1227鑽石",
-          "price": "115.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "2210鑽石",
-          "price": "224.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "4297鑽石",
-          "price": "447.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "6504鑽石",
-          "price": "669.00",
-          "old_price": null,
-          "sort_order": 3
-        },
-        {
-          "denom": "11416鑽石",
-          "price": "1115.00",
-          "old_price": null,
-          "sort_order": 4
-        },
-        {
-          "denom": "24549鑽石",
-          "price": "2230.00",
-          "old_price": null,
-          "sort_order": 5
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "category_id": 3,
-      "slug": "facecast",
-      "name": "FaceCast 代儲",
-      "description": "FaceCast 直播／語音平台代儲，下單填寫平台帳號 ID，付款後由客服代充到帳。\n僅適用官方客戶端，下單前請核對帳號與所選面額；代儲完成後原則上不予退款。",
-      "guide": "1. 於平台 App 內個人資料頁查看並記下帳號 ID，下單時完整填寫\n2. 選擇所需面額，以港幣完成付款\n3. 客服核對帳號後代充，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
-      "notice": null,
-      "image": "/assets/facecast.webp",
-      "type": "facecast",
-      "sort_order": 69,
-      "seo_title": "FaceCast 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "FaceCast 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "300鑽石",
-          "price": "40.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "3000鑽石",
-          "price": "350.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "6000鑽石",
-          "price": "700.00",
-          "old_price": null,
-          "sort_order": 2
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "category_id": 3,
-      "slug": "firefly-live",
-      "name": "Firefly Live 螢火蟲",
-      "description": "Firefly Live 螢火蟲直播／語音平台代儲，下單填寫平台帳號 ID，付款後由客服代充到帳。\n僅適用官方客戶端，下單前請核對帳號與所選面額；代儲完成後原則上不予退款。",
-      "guide": "1. 於平台 App 內個人資料頁查看並記下帳號 ID，下單時完整填寫\n2. 選擇所需面額，以港幣完成付款\n3. 客服核對帳號後代充，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
-      "notice": null,
-      "image": "/assets/firefly-live.webp",
-      "type": "firefly",
-      "sort_order": 70,
-      "seo_title": "Firefly Live 螢火蟲 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "Firefly Live 螢火蟲平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "990鑽石",
-          "price": "125.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "1980鑽石",
-          "price": "250.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "4950鑽石",
-          "price": "625.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "9900鑽石",
-          "price": "1250.00",
-          "old_price": null,
-          "sort_order": 3
-        },
-        {
-          "denom": "29700鑽石",
-          "price": "3750.00",
-          "old_price": null,
-          "sort_order": 4
-        },
-        {
-          "denom": "49500鑽石",
-          "price": "6250.00",
-          "old_price": null,
-          "sort_order": 5
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "category_id": 3,
-      "slug": "omlet-arcade",
-      "name": "Omlet Arcade",
-      "description": "Omlet Arcade 直播／語音平台代儲，下單填寫平台帳號 ID，付款後由客服代充到帳。\n僅適用官方客戶端，下單前請核對帳號與所選面額；代儲完成後原則上不予退款。",
-      "guide": "1. 於平台 App 內個人資料頁查看並記下帳號 ID，下單時完整填寫\n2. 選擇所需面額，以港幣完成付款\n3. 客服核對帳號後代充，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
-      "notice": null,
-      "image": "/assets/omlet-arcade.webp",
-      "type": "omlet",
-      "sort_order": 71,
-      "seo_title": "Omlet Arcade 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "Omlet Arcade 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "70 Tokens",
-          "price": "7.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "350 Tokens",
-          "price": "35.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "720 Tokens",
-          "price": "68.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "1440 Tokens",
-          "price": "136.00",
-          "old_price": null,
-          "sort_order": 3
-        },
-        {
-          "denom": "3600 Tokens",
-          "price": "340.00",
-          "old_price": null,
-          "sort_order": 4
-        },
-        {
-          "denom": "7500 Tokens",
-          "price": "680.00",
-          "old_price": null,
-          "sort_order": 5
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "category_id": 3,
-      "slug": "lang-live",
-      "name": "浪Live",
-      "description": "浪Live 直播／語音平台代儲，下單填寫平台帳號 ID，付款後由客服代充到帳。\n僅適用官方客戶端，下單前請核對帳號與所選面額；代儲完成後原則上不予退款。",
-      "guide": "1. 於平台 App 內個人資料頁查看並記下帳號 ID，下單時完整填寫\n2. 選擇所需面額，以港幣完成付款\n3. 客服核對帳號後代充，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
-      "notice": null,
-      "image": "/assets/lang-live.webp",
-      "type": "langlive",
-      "sort_order": 72,
-      "seo_title": "浪Live 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "浪Live 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "300浪花",
-          "price": "13.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "900浪花",
-          "price": "35.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "1800浪花",
-          "price": "70.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "3000浪花",
-          "price": "114.00",
-          "old_price": null,
-          "sort_order": 3
-        },
-        {
-          "denom": "6000浪花",
-          "price": "226.00",
-          "old_price": null,
-          "sort_order": 4
-        },
-        {
-          "denom": "18000浪花",
-          "price": "678.00",
-          "old_price": null,
-          "sort_order": 5
-        },
-        {
-          "denom": "30000浪花",
-          "price": "1125.00",
-          "old_price": null,
-          "sort_order": 6
-        },
-        {
-          "denom": "60000浪花",
-          "price": "2245.00",
-          "old_price": null,
-          "sort_order": 7
-        }
-      ]
-    },
-    {
-      "id": 74,
-      "category_id": 3,
-      "slug": "liveme",
-      "name": "LiveMe",
-      "description": "LiveMe 直播／語音平台代儲，下單填寫平台帳號 ID，付款後由客服代充到帳。\n僅適用官方客戶端，下單前請核對帳號與所選面額；代儲完成後原則上不予退款。",
-      "guide": "1. 於平台 App 內個人資料頁查看並記下帳號 ID，下單時完整填寫\n2. 選擇所需面額，以港幣完成付款\n3. 客服核對帳號後代充，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
-      "notice": null,
-      "image": "/assets/liveme.webp",
-      "type": "liveme",
-      "sort_order": 73,
-      "seo_title": "LiveMe 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "LiveMe 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "699 Points",
-          "price": "70.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "3499 Points",
-          "price": "300.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "6999 Points",
-          "price": "600.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "69999 Points",
-          "price": "5900.00",
-          "old_price": null,
-          "sort_order": 3
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "category_id": 3,
-      "slug": "bigo-live",
-      "name": "BIGO LIVE",
-      "description": "BIGO LIVE 直播／語音平台代儲，下單填寫平台帳號 ID，付款後由客服代充到帳。\n僅適用官方客戶端，下單前請核對帳號與所選面額；代儲完成後原則上不予退款。",
-      "guide": "1. 於平台 App 內個人資料頁查看並記下帳號 ID，下單時完整填寫\n2. 選擇所需面額，以港幣完成付款\n3. 客服核對帳號後代充，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
-      "notice": null,
-      "image": "/assets/bigo-live.webp",
-      "type": "bigo",
-      "sort_order": 74,
-      "seo_title": "BIGO LIVE 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "BIGO LIVE 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "100鑽石",
-          "price": "20.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "400鑽石",
-          "price": "65.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "800鑽石",
-          "price": "129.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "1600鑽石",
-          "price": "257.00",
-          "old_price": null,
-          "sort_order": 3
-        },
-        {
-          "denom": "2400鑽石",
-          "price": "385.00",
-          "old_price": null,
-          "sort_order": 4
-        },
-        {
-          "denom": "4000鑽石",
-          "price": "641.00",
-          "old_price": null,
-          "sort_order": 5
-        },
-        {
-          "denom": "8000鑽石",
-          "price": "1282.00",
-          "old_price": null,
-          "sort_order": 6
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "category_id": 3,
-      "slug": "pong-pong",
-      "name": "Pong Pong 代儲",
-      "description": "Pong Pong 直播／語音平台代儲，下單填寫平台帳號 ID，付款後由客服代充到帳。\n僅適用官方客戶端，下單前請核對帳號與所選面額；代儲完成後原則上不予退款。",
-      "guide": "1. 於平台 App 內個人資料頁查看並記下帳號 ID，下單時完整填寫\n2. 選擇所需面額，以港幣完成付款\n3. 客服核對帳號後代充，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
-      "notice": null,
-      "image": "/assets/pong-pong.webp",
-      "type": "pongpong",
-      "sort_order": 75,
-      "seo_title": "Pong Pong 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "Pong Pong 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "64金幣",
-          "price": "7.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "649金幣",
-          "price": "70.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "3249金幣",
-          "price": "320.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "6499金幣",
-          "price": "630.00",
-          "old_price": null,
-          "sort_order": 3
-        }
-      ]
-    },
-    {
       "id": 79,
       "category_id": 3,
       "slug": "girls-pact-connect",
@@ -4477,7 +3671,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/girls-pact-connect.webp",
       "type": "solaplay",
-      "sort_order": 76,
+      "sort_order": 62,
       "seo_title": "Girls Pact : Connect 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Girls Pact : Connect（Solaplay Games）平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -4541,7 +3735,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/where-winds-meet.webp",
       "type": "everstone",
-      "sort_order": 77,
+      "sort_order": 63,
       "seo_title": "燕雲十六聲 長鳴珠代儲｜網易 Everstone｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "燕雲十六聲（Where Winds Meet）長鳴珠、月卡、戰令與禮包代儲，下單填 UID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -4629,7 +3823,7 @@ window.SITE = {
       "notice": "This product is a virtual digital good. Once delivered, no refunds or exchanges are provided.\nBefore purchasing, please confirm that your account, region, and platform are correct.\nAfter the card is issued, please redeem it as soon as possible and verify the card code or top-up information.\nIf you encounter any order issues, please keep your order number and contact customer service for assistance.\nThe platform is not responsible for any inability to use the product caused by personal input errors.",
       "image": "/storage/products/01M9MN0PG62DWPZFNE57K2A4R9.png",
       "type": " Yoki",
-      "sort_order": 78,
+      "sort_order": 64,
       "seo_title": "Yoki Coins card｜絕地求生 M 儲值｜即買即發｜UidUid",
       "seo_description": "Yoki Coins  直充儲值，香港 / 澳門適用，支援 PayMe、WeChat Pay、AlipayHK，付款後快速交付，無需登入帳號，安全方便｜UidUid",
       "plans": [
@@ -4675,7 +3869,7 @@ window.SITE = {
       "notice": "本商品為虛擬數位商品，一經交付不設退款及更換。\n購買前請確認帳號、地區與平台是否正確。\n發卡後請盡快領取並核對卡密或儲值資訊。\n如遇訂單異常，請保留訂單編號並聯絡客服處理。\n因個人填寫錯誤導致無法使用，本平台不負擔責任。",
       "image": "/storage/products/01M9MPC3GFF5RE7KVKPFVHGXNY.png",
       "type": "steam",
-      "sort_order": 79,
+      "sort_order": 65,
       "seo_title": "透過uiduid購買Dark Deity7x24小時在線發貨！",
       "seo_description": "Dark Deity (Steam  官方兌換碼｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "plans": [
