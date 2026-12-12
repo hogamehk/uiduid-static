@@ -538,7 +538,7 @@ function renderCart() {
         return '<div class="co-row" data-pid="' + esc(l.pid) + '" data-plan="' + esc(l.planId) + '"><span class="r-name">' + esc(l.name) + '</span><span class="r-plan">' + esc(l.denom) + ' × ' + l.qty + '</span><span class="r-sub">' + money(l.price * l.qty) + '</span></div>';
     }).join('');
 
-    var qr = qrUrl ? '<div class="co-qr"><img src="' + esc(qrUrl) + '" alt="WeChat(微信)客服二維碼" loading="lazy"><p>長按識別，添加客服微信（' + esc(wechat) + '）</p></div>' : '';
+    var qr = '';
 
     main.innerHTML =
         '<div class="detail-sticky"><div class="all-nav"><a class="back" href="#/" aria-label="返回">‹</a><h2>購物車</h2></div></div>' +
