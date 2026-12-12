@@ -34,7 +34,7 @@ robots.txt
 1. 把本目錄內容放進倉庫根目錄（或 `docs/`）。
 2. 倉庫 Settings → Pages → 選擇對應分支與目錄，儲存。
 3. 所有連結與圖片皆為相對路徑，子目錄部署（`user.github.io/repo/`）也無需改 base。
-4. 上線後可補 `sitemap.xml`，並把 `robots.txt` 裡的 Sitemap 行打開。
+4. `sitemap.xml` 已依 `js/data.js` 產生（首頁／列表／分類／商品／公告／固定頁），`robots.txt` 已宣告 Sitemap 網址。
 
 ## 重新整理資料（備份來源）
 
