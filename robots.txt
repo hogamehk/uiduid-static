@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# 上線後可補: Sitemap: https://uiduid.store/sitemap.xml
