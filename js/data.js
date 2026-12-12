@@ -3880,6 +3880,94 @@ window.SITE = {
           "sort_order": 0
         }
       ]
+    },
+    {
+      "id": 81,
+      "category_id": 3,
+      "slug": "bigo-live",
+      "name": "Bigo Live",
+      "description": "Bigo Live 平台代儲值（Bigo Technology Pte. Ltd.），無需提供帳號密碼，僅需提供 Bigo 帳號 UID，由客服代為儲值對應鑽石。\n下單前請核對帳號 UID 與所選面額；代儲完成後原則上不予退款。",
+      "guide": "1. 於 Bigo Live 個人資料頁查看並記下帳號 UID，下單時完整填寫\n2. 選擇所需鑽石面額，以港幣完成付款\n3. 客服核對帳號後代充鑽石，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
+      "notice": null,
+      "image": "/assets/bigo-live.webp",
+      "type": "bigo",
+      "sort_order": 66,
+      "seo_title": "Bigo Live 鑽石代儲 官方直充｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "Bigo Live（Bigo Technology Pte. Ltd.）平台鑽石代儲，下單填寫帳號 UID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
+      "plans": [
+        {
+          "denom": "500 鑽石",
+          "price": "88.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "800 鑽石",
+          "price": "142.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "1,000 鑽石",
+          "price": "177.00",
+          "old_price": null,
+          "sort_order": 2
+        },
+        {
+          "denom": "2,000 鑽石",
+          "price": "354.00",
+          "old_price": null,
+          "sort_order": 3
+        },
+        {
+          "denom": "3,000 鑽石",
+          "price": "531.00",
+          "old_price": null,
+          "sort_order": 4
+        },
+        {
+          "denom": "4,000 鑽石",
+          "price": "708.00",
+          "old_price": null,
+          "sort_order": 5
+        },
+        {
+          "denom": "5,000 鑽石",
+          "price": "885.00",
+          "old_price": null,
+          "sort_order": 6
+        },
+        {
+          "denom": "8,000 鑽石",
+          "price": "1415.00",
+          "old_price": null,
+          "sort_order": 7
+        },
+        {
+          "denom": "10,000 鑽石",
+          "price": "1769.00",
+          "old_price": null,
+          "sort_order": 8
+        },
+        {
+          "denom": "16,000 鑽石",
+          "price": "2831.00",
+          "old_price": null,
+          "sort_order": 9
+        },
+        {
+          "denom": "24,000 鑽石",
+          "price": "4246.00",
+          "old_price": null,
+          "sort_order": 10
+        },
+        {
+          "denom": "40,000 鑽石",
+          "price": "7077.00",
+          "old_price": null,
+          "sort_order": 11
+        }
+      ]
     }
   ],
   "news": [
