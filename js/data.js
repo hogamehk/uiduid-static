@@ -257,7 +257,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/kingshot.webp",
       "type": "kingshot",
-      "sort_order": 1,
+      "sort_order": 2,
       "seo_title": "Kingshot 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Kingshot 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -327,7 +327,7 @@ window.SITE = {
       "notice": "本商品為虛擬數位商品，一經交付不設退款及更換。\n購買前請確認帳號、地區與平台是否正確。\n發卡後請盡快領取並核對卡密或儲值資訊。\n如遇訂單異常，請保留訂單編號並聯絡客服處理。\n因個人填寫錯誤導致無法使用，本平台不負擔責任。\n感謝你的購買！\n",
       "image": "/assets/mycard.webp",
       "type": "mycard_tw",
-      "sort_order": 2,
+      "sort_order": 3,
       "seo_title": "MyCard（台灣） 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "MyCard（台灣） 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -469,7 +469,7 @@ window.SITE = {
       "notice": "本商品為虛擬數位商品，一經交付不設退款及更換。\n購買前請確認帳號、地區與平台是否正確。\n發卡後請盡快領取並核對卡密或儲值資訊。\n如遇訂單異常，請保留訂單編號並聯絡客服處理。\n因個人填寫錯誤導致無法使用，本平台不負擔責任。",
       "image": "/storage/products/01M9GNB89S3KGYJ93MEHAHW5YK.png",
       "type": "PUBG MOBILE",
-      "sort_order": 2,
+      "sort_order": 4,
       "seo_title": "PUBG MOBILE UID 直充｜絕地求生 M 儲值｜即買即發｜UidUid",
       "seo_description": "PUBG MOBILE UID 直充儲值，香港 / 澳門適用，支援 PayMe、WeChat Pay、AlipayHK，付款後快速交付，無需登入帳號，安全方便｜UidUid",
       "plans": [
@@ -521,7 +521,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/mycard.webp",
       "type": "mycard_hk",
-      "sort_order": 3,
+      "sort_order": 5,
       "seo_title": "MyCard（香港） 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "MyCard（香港） 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -651,7 +651,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/funtown.webp",
       "type": "funtown",
-      "sort_order": 4,
+      "sort_order": 6,
       "seo_title": "戲谷卡 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "戲谷卡 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -709,7 +709,7 @@ window.SITE = {
       "notice": null,
       "image": "/storage/products/01M9FT5PN64KZ8C7KTG9BV3X12.webp",
       "type": "lager",
-      "sort_order": 5,
+      "sort_order": 7,
       "seo_title": "雷爵EZ通用卡 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "雷爵EZ通用卡 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -749,7 +749,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/gash_tw.webp",
       "type": "gash_tw",
-      "sort_order": 6,
+      "sort_order": 8,
       "seo_title": "GASH（台灣） 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "GASH（台灣） 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -819,7 +819,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/gash_hk.webp",
       "type": "gash_hk",
-      "sort_order": 7,
+      "sort_order": 9,
       "seo_title": "GASH（香港） 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "GASH（香港） 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -958,6 +958,254 @@ window.SITE = {
       ]
     },
     {
+      "id": 40,
+      "category_id": 1,
+      "slug": "garena-tw",
+      "name": "Garena 貝殼幣",
+      "description": "Garena（台灣）儲值卡，可用於在您的Garena 帳號內儲值，兌換遊戲、應用程式、數位內容或會員等服務。\n本商品為台灣地區對應的貝殼幣，購買前請確認您的帳戶地區與卡券地區一致，以免無法兌換。\n請妥善保管收到的卡號與密碼，勿將卡號密碼透露給任何人。",
+      "guide": "1. 登入對應的Garena 帳號，確認帳號地區正確\n2. 進入儲值／兌換入口，準備好帳號與相關資訊\n3. 輸入收到的卡號與密碼，提交兌換\n4. 兌換完成後返回帳戶餘額或點數頁面核對到帳，交易即完成",
+      "notice": null,
+      "image": "/assets/garena-tw.webp",
+      "type": "garena_tw",
+      "sort_order": 10,
+      "seo_title": "Garena 貝殼幣 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "Garena 貝殼幣 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
+      "plans": [
+        {
+          "denom": "70 點",
+          "price": "13.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "140 點",
+          "price": "25.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "350 點",
+          "price": "58.00",
+          "old_price": null,
+          "sort_order": 2
+        },
+        {
+          "denom": "700 點",
+          "price": "114.00",
+          "old_price": null,
+          "sort_order": 3
+        },
+        {
+          "denom": "1,400 點",
+          "price": "228.00",
+          "old_price": null,
+          "sort_order": 4
+        },
+        {
+          "denom": "2,860 點",
+          "price": "338.00",
+          "old_price": null,
+          "sort_order": 5
+        },
+        {
+          "denom": "4,186 點",
+          "price": "680.40",
+          "old_price": null,
+          "sort_order": 6
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "category_id": 1,
+      "slug": "9card",
+      "name": "9Card（980x）",
+      "description": "9Card（980x）通用點卡，可用於在支援平台儲值點數，兌換遊戲、會員及數位內容等服務。\n本商品卡密對應指定平台與地區，購買前請確認您的使用平台與卡券類型一致，以免無法兌換。\n請妥善保管收到的卡號與密碼，勿將卡號密碼透露給任何人。",
+      "guide": "1. 進入對應支援平台的儲值／兌換入口\n2. 確認帳號、地區與卡券類型正確\n3. 輸入收到的卡號與密碼，提交兌換\n4. 兌換完成後返回帳戶餘額或點數頁面核對到帳，交易即完成",
+      "notice": null,
+      "image": "/assets/9card.webp",
+      "type": "9card",
+      "sort_order": 11,
+      "seo_title": "9Card（980x）點卡 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "9Card（980x）點卡 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認使用平台、地區與卡券類型，如有疑問歡迎聯絡客服查詢。",
+      "plans": [
+        {
+          "denom": "150 點",
+          "price": "41.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "400 點",
+          "price": "108.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "1200 點",
+          "price": "324.00",
+          "old_price": null,
+          "sort_order": 2
+        },
+        {
+          "denom": "3000 點",
+          "price": "810.00",
+          "old_price": null,
+          "sort_order": 3
+        },
+        {
+          "denom": "5000 點",
+          "price": "1235.00",
+          "old_price": null,
+          "sort_order": 4
+        },
+        {
+          "denom": "10000 點",
+          "price": "2468.00",
+          "old_price": null,
+          "sort_order": 5
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "category_id": 1,
+      "slug": "webmoney",
+      "name": "WebMoney",
+      "description": "WebMoney 電子錢包儲值卡，可用於在您的 WebMoney 帳戶內儲值，兌換遊戲、數位內容及各類線上支付。\n本商品為對應的日圓餘額，購買前請確認您的帳戶地區與卡券類型一致，以免無法兌換。\n請妥善保管收到的卡號與密碼，勿將卡號密碼透露給任何人。",
+      "guide": "1. 登入對應的 WebMoney 帳號，確認帳號與地區正確\n2. 進入儲值／兌換入口，準備好帳號與相關資訊\n3. 輸入收到的卡號與密碼，提交兌換\n4. 兌換完成後返回帳戶餘額頁面核對到帳，交易即完成",
+      "notice": null,
+      "image": "/assets/webmoney.webp",
+      "type": "webmoney",
+      "sort_order": 12,
+      "seo_title": "WebMoney 儲值卡 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "WebMoney 儲值卡 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
+      "plans": [
+        {
+          "denom": "500円",
+          "price": "36.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "1000円",
+          "price": "55.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "2000円",
+          "price": "110.00",
+          "old_price": null,
+          "sort_order": 2
+        },
+        {
+          "denom": "3000円",
+          "price": "168.00",
+          "old_price": null,
+          "sort_order": 3
+        },
+        {
+          "denom": "5000円",
+          "price": "267.00",
+          "old_price": null,
+          "sort_order": 4
+        },
+        {
+          "denom": "10000円",
+          "price": "534.00",
+          "old_price": null,
+          "sort_order": 5
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "category_id": 1,
+      "slug": "cherry-credits",
+      "name": "Cherry Credits CC",
+      "description": "Cherry Credits 點數卡，可用於在支援平台儲值 CC 點數，兌換遊戲、會員及數位內容等服務。\n本商品卡密對應指定平台，購買前請確認您的使用平台與卡券類型一致，以免無法兌換。\n請妥善保管收到的卡號與密碼，勿將卡號密碼透露給任何人。",
+      "guide": "1. 進入對應支援平台的儲值／兌換入口\n2. 確認帳號、平台與卡券類型正確\n3. 輸入收到的卡號與密碼，提交兌換\n4. 兌換完成後返回帳戶餘額或點數頁面核對到帳，交易即完成",
+      "notice": null,
+      "image": "/assets/cherry-credits.webp",
+      "type": "cherry",
+      "sort_order": 13,
+      "seo_title": "Cherry Credits CC 點數卡 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "Cherry Credits CC 點數卡 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認使用平台與卡券類型，如有疑問歡迎聯絡客服查詢。",
+      "plans": [
+        {
+          "denom": "5,000 CC",
+          "price": "30.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "10,000 CC",
+          "price": "61.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "30,000 CC",
+          "price": "183.00",
+          "old_price": null,
+          "sort_order": 2
+        },
+        {
+          "denom": "50,000 CC",
+          "price": "305.00",
+          "old_price": null,
+          "sort_order": 3
+        },
+        {
+          "denom": "100,000 CC",
+          "price": "610.00",
+          "old_price": null,
+          "sort_order": 4
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "category_id": 1,
+      "slug": "lol-kr",
+      "name": "韓服LOL卡",
+      "description": "韓國伺服器《英雄聯盟》（League of Legends）RP 點券儲值卡，僅適用韓服帳號兌換。\n下單後於訂單頁查看卡密，憑卡密於韓服客戶端商店儲值 RP，請依訂單面額選擇對應檔位。\n台服、港澳、北美、歐洲等其他地區帳號無法兌換，購買前請確認帳號伺服器。",
+      "guide": "1. 以韓服《英雄聯盟》帳號登入客戶端，進入商店購買 RP\n2. 確認帳號為韓服，並選擇與所購相同的面額\n3. 選取點數卡／預付卡儲值方式，輸入訂單頁顯示的卡密\n4. 兌換完成後返回 RP 餘額頁面核對到帳，交易即完成",
+      "notice": null,
+      "image": "/assets/lol-kr.webp",
+      "type": "lol_kr",
+      "sort_order": 14,
+      "seo_title": "韓服LOL卡 英雄聯盟 RP 點券 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "韓服英雄聯盟（LOL）RP 點券儲值卡，僅限韓服帳號兌換，即買即發、手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；下單前請確認帳號為韓服及所選面額，如有疑問歡迎聯絡客服查詢。",
+      "plans": [
+        {
+          "denom": "575 RP",
+          "price": "41.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "1380 RP",
+          "price": "105.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "2800 RP",
+          "price": "194.00",
+          "old_price": null,
+          "sort_order": 2
+        },
+        {
+          "denom": "4500 RP",
+          "price": "305.00",
+          "old_price": null,
+          "sort_order": 3
+        }
+      ]
+    },
+    {
       "id": 9,
       "category_id": 2,
       "slug": "itunes-jp",
@@ -967,7 +1215,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/itunes-jp.webp",
       "type": "itunes_jp",
-      "sort_order": 8,
+      "sort_order": 15,
       "seo_title": "iTunes Gift Card 日本 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "iTunes Gift Card 日本 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1019,7 +1267,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/razer.webp",
       "type": "razer_hk",
-      "sort_order": 9,
+      "sort_order": 16,
       "seo_title": "Razer Gold 香港 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Razer Gold 香港 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1065,7 +1313,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/razer.webp",
       "type": "razer_tw",
-      "sort_order": 10,
+      "sort_order": 17,
       "seo_title": "Razer Gold 台灣 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Razer Gold 台灣 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1111,7 +1359,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/razer.webp",
       "type": "razer_us",
-      "sort_order": 11,
+      "sort_order": 18,
       "seo_title": "Razer Gold 美國 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Razer Gold 美國 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1169,7 +1417,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/razer.webp",
       "type": "razer_sg",
-      "sort_order": 12,
+      "sort_order": 19,
       "seo_title": "Razer Gold 新加坡 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Razer Gold 新加坡 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1227,7 +1475,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/razer.webp",
       "type": "razer_my",
-      "sort_order": 13,
+      "sort_order": 20,
       "seo_title": "Razer Gold 馬來 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Razer Gold 馬來 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1297,7 +1545,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/razer.webp",
       "type": "razer_ca",
-      "sort_order": 14,
+      "sort_order": 21,
       "seo_title": "Razer Gold 加拿大 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Razer Gold 加拿大 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1331,7 +1579,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/razer.webp",
       "type": "razer_au",
-      "sort_order": 15,
+      "sort_order": 22,
       "seo_title": "Razer Gold 澳洲 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Razer Gold 澳洲 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1365,7 +1613,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/razer.webp",
       "type": "razer_br",
-      "sort_order": 16,
+      "sort_order": 23,
       "seo_title": "Razer Gold 巴西 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Razer Gold 巴西 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1393,7 +1641,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/razer.webp",
       "type": "razer_eu",
-      "sort_order": 17,
+      "sort_order": 24,
       "seo_title": "Razer Gold 歐洲 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Razer Gold 歐洲 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1433,7 +1681,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/google-us.webp",
       "type": "gp_us",
-      "sort_order": 18,
+      "sort_order": 25,
       "seo_title": "Google Play Gift Card 美國 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Google Play Gift Card 美國 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1485,7 +1733,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/google-jp.webp",
       "type": "gp_jp",
-      "sort_order": 19,
+      "sort_order": 26,
       "seo_title": "Google Play Gift Card 日本 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Google Play Gift Card 日本 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1543,7 +1791,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/google-hk.webp",
       "type": "gp_hk",
-      "sort_order": 20,
+      "sort_order": 27,
       "seo_title": "Google Play Gift Card 香港 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Google Play Gift Card 香港 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1583,7 +1831,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/mhr.webp",
       "type": "mhr",
-      "sort_order": 21,
+      "sort_order": 28,
       "seo_title": "怪物獵人：旅人 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "怪物獵人：旅人 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1653,7 +1901,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/psn.webp",
       "type": "psn_hk",
-      "sort_order": 22,
+      "sort_order": 29,
       "seo_title": "PSN 香港 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "PSN 香港 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1717,7 +1965,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/psn.webp",
       "type": "psn_jp",
-      "sort_order": 23,
+      "sort_order": 30,
       "seo_title": "PSN 日本 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "PSN 日本 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1763,7 +2011,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/psn.webp",
       "type": "psn_us",
-      "sort_order": 24,
+      "sort_order": 31,
       "seo_title": "PSN 美國 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "PSN 美國 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1821,7 +2069,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/steam.webp",
       "type": "steam_hk",
-      "sort_order": 25,
+      "sort_order": 32,
       "seo_title": "STEAM 香港 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "STEAM 香港 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1909,7 +2157,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/steam.webp",
       "type": "steam_us",
-      "sort_order": 26,
+      "sort_order": 33,
       "seo_title": "STEAM（美金） 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "STEAM（美金） 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1937,7 +2185,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/steam.webp",
       "type": "steam_tw",
-      "sort_order": 27,
+      "sort_order": 34,
       "seo_title": "STEAM 台灣 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "STEAM 台灣 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -1995,7 +2243,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/switch.webp",
       "type": "switch_jp",
-      "sort_order": 28,
+      "sort_order": 35,
       "seo_title": "任天堂 日本 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "任天堂 日本 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -2053,7 +2301,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/switch.webp",
       "type": "switch_us",
-      "sort_order": 29,
+      "sort_order": 36,
       "seo_title": "任天堂 美國 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "任天堂 美國 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -2123,7 +2371,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/switch.webp",
       "type": "switch_hk",
-      "sort_order": 30,
+      "sort_order": 37,
       "seo_title": "任天堂 香港 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "任天堂 香港 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -2157,7 +2405,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/dmm.webp",
       "type": "dmm_jp",
-      "sort_order": 31,
+      "sort_order": 38,
       "seo_title": "DMM Point 日本 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "DMM Point 日本 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -2203,7 +2451,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/xbox.webp",
       "type": "xbox_jp",
-      "sort_order": 32,
+      "sort_order": 39,
       "seo_title": "Xbox Gift Card 日本 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Xbox Gift Card 日本 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -2255,7 +2503,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/xbox.webp",
       "type": "xbox_hk",
-      "sort_order": 33,
+      "sort_order": 40,
       "seo_title": "Xbox Gift Card 香港 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Xbox Gift Card 香港 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -2289,7 +2537,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/xbox.webp",
       "type": "xbox_us",
-      "sort_order": 34,
+      "sort_order": 41,
       "seo_title": "Xbox Gift Card 美國 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Xbox Gift Card 美國 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -2365,7 +2613,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/hok.webp",
       "type": "hok",
-      "sort_order": 35,
+      "sort_order": 42,
       "seo_title": "Honor of Kings 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Honor of Kings 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -2453,7 +2701,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/dragon-nest.webp",
       "type": "dn",
-      "sort_order": 36,
+      "sort_order": 43,
       "seo_title": "龍之谷：經典再現 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "龍之谷：經典再現 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -2535,7 +2783,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/valorant.webp",
       "type": "valorant_my",
-      "sort_order": 37,
+      "sort_order": 44,
       "seo_title": "VALORANT（馬來服） 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "VALORANT（馬來服） 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -2587,7 +2835,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/valorant.webp",
       "type": "valorant_hk",
-      "sort_order": 38,
+      "sort_order": 45,
       "seo_title": "VALORANT（港服） 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "VALORANT（港服） 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -2648,64 +2896,6 @@ window.SITE = {
       ]
     },
     {
-      "id": 40,
-      "category_id": 1,
-      "slug": "garena-tw",
-      "name": "Garena 貝殼幣",
-      "description": "Garena（台灣）儲值卡，可用於在您的Garena 帳號內儲值，兌換遊戲、應用程式、數位內容或會員等服務。\n本商品為台灣地區對應的貝殼幣，購買前請確認您的帳戶地區與卡券地區一致，以免無法兌換。\n請妥善保管收到的卡號與密碼，勿將卡號密碼透露給任何人。",
-      "guide": "1. 登入對應的Garena 帳號，確認帳號地區正確\n2. 進入儲值／兌換入口，準備好帳號與相關資訊\n3. 輸入收到的卡號與密碼，提交兌換\n4. 兌換完成後返回帳戶餘額或點數頁面核對到帳，交易即完成",
-      "notice": null,
-      "image": "/assets/garena-tw.webp",
-      "type": "garena_tw",
-      "sort_order": 39,
-      "seo_title": "Garena 貝殼幣 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "Garena 貝殼幣 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "70 點",
-          "price": "13.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "140 點",
-          "price": "25.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "350 點",
-          "price": "58.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "700 點",
-          "price": "114.00",
-          "old_price": null,
-          "sort_order": 3
-        },
-        {
-          "denom": "1,400 點",
-          "price": "228.00",
-          "old_price": null,
-          "sort_order": 4
-        },
-        {
-          "denom": "2,860 點",
-          "price": "338.00",
-          "old_price": null,
-          "sort_order": 5
-        },
-        {
-          "denom": "4,186 點",
-          "price": "680.40",
-          "old_price": null,
-          "sort_order": 6
-        }
-      ]
-    },
-    {
       "id": 41,
       "category_id": 2,
       "slug": "itunes-tw",
@@ -2715,7 +2905,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/itunes-tw.webp",
       "type": "itunes_tw",
-      "sort_order": 40,
+      "sort_order": 46,
       "seo_title": "iTunes Gift Card 台灣 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "iTunes Gift Card 台灣 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -2779,7 +2969,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/itunes-us.webp",
       "type": "itunes_us",
-      "sort_order": 41,
+      "sort_order": 47,
       "seo_title": "iTunes Gift Card 美國 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "iTunes Gift Card 美國 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -2813,7 +3003,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/itunes-cn.webp",
       "type": "itunes_cn",
-      "sort_order": 42,
+      "sort_order": 48,
       "seo_title": "iTunes Gift Card 中國 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "iTunes Gift Card 中國 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -2871,7 +3061,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/mico.webp",
       "type": "mico",
-      "sort_order": 42,
+      "sort_order": 49,
       "seo_title": "MICO Live 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "MICO Live 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -2989,7 +3179,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/whiteout.webp",
       "type": "whiteout",
-      "sort_order": 44,
+      "sort_order": 50,
       "seo_title": "寒霜啟示錄 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "寒霜啟示錄 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3065,7 +3255,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/lordrush.webp",
       "type": "lordrush",
-      "sort_order": 45,
+      "sort_order": 51,
       "seo_title": "Lordrush 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Lordrush 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3117,7 +3307,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/gta6.webp",
       "type": "gta6_xbox",
-      "sort_order": 46,
+      "sort_order": 52,
       "seo_title": "Grand Theft Auto VI (XBOX) 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Grand Theft Auto VI (XBOX) 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3145,7 +3335,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/wukong.webp",
       "type": "wukong",
-      "sort_order": 47,
+      "sort_order": 53,
       "seo_title": "Black Myth: Wukong (Steam) 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Black Myth: Wukong (Steam) 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3173,7 +3363,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/phantom.webp",
       "type": "phantom",
-      "sort_order": 48,
+      "sort_order": 54,
       "seo_title": "Phantom Blade Zero (Steam ASIA) 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Phantom Blade Zero (Steam ASIA) 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3201,7 +3391,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/chatgpt.webp",
       "type": "chatgpt",
-      "sort_order": 49,
+      "sort_order": 55,
       "seo_title": "OpenAI ChatGPT 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "OpenAI ChatGPT 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3265,7 +3455,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/aqy.webp",
       "type": "aqy",
-      "sort_order": 50,
+      "sort_order": 56,
       "seo_title": "愛奇藝 (香港) 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "愛奇藝 (香港) 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3329,7 +3519,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/viu.webp",
       "type": "viu",
-      "sort_order": 51,
+      "sort_order": 57,
       "seo_title": "Viu 升級會員 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Viu 升級會員 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3357,7 +3547,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/itunes-hk.webp",
       "type": "itunes_hk",
-      "sort_order": 52,
+      "sort_order": 58,
       "seo_title": "iTunes Gift Card 香港 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "iTunes Gift Card 香港 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3403,7 +3593,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/amazon.webp",
       "type": "amazon_jp",
-      "sort_order": 53,
+      "sort_order": 59,
       "seo_title": "Amazon Gift Card 日本 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Amazon Gift Card 日本 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3455,7 +3645,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/amazon.webp",
       "type": "amazon_us",
-      "sort_order": 54,
+      "sort_order": 60,
       "seo_title": "Amazon Gift Card 美國 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Amazon Gift Card 美國 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3489,7 +3679,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/uber-eats.webp",
       "type": "uber_eats",
-      "sort_order": 55,
+      "sort_order": 61,
       "seo_title": "Uber Eats Gift Card 日本 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Uber Eats Gift Card 日本 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3526,196 +3716,6 @@ window.SITE = {
       ]
     },
     {
-      "id": 59,
-      "category_id": 1,
-      "slug": "9card",
-      "name": "9Card（980x）",
-      "description": "9Card（980x）通用點卡，可用於在支援平台儲值點數，兌換遊戲、會員及數位內容等服務。\n本商品卡密對應指定平台與地區，購買前請確認您的使用平台與卡券類型一致，以免無法兌換。\n請妥善保管收到的卡號與密碼，勿將卡號密碼透露給任何人。",
-      "guide": "1. 進入對應支援平台的儲值／兌換入口\n2. 確認帳號、地區與卡券類型正確\n3. 輸入收到的卡號與密碼，提交兌換\n4. 兌換完成後返回帳戶餘額或點數頁面核對到帳，交易即完成",
-      "notice": null,
-      "image": "/assets/9card.webp",
-      "type": "9card",
-      "sort_order": 56,
-      "seo_title": "9Card（980x）點卡 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "9Card（980x）點卡 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認使用平台、地區與卡券類型，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "150 點",
-          "price": "41.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "400 點",
-          "price": "108.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "1200 點",
-          "price": "324.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "3000 點",
-          "price": "810.00",
-          "old_price": null,
-          "sort_order": 3
-        },
-        {
-          "denom": "5000 點",
-          "price": "1235.00",
-          "old_price": null,
-          "sort_order": 4
-        },
-        {
-          "denom": "10000 點",
-          "price": "2468.00",
-          "old_price": null,
-          "sort_order": 5
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "category_id": 1,
-      "slug": "webmoney",
-      "name": "WebMoney",
-      "description": "WebMoney 電子錢包儲值卡，可用於在您的 WebMoney 帳戶內儲值，兌換遊戲、數位內容及各類線上支付。\n本商品為對應的日圓餘額，購買前請確認您的帳戶地區與卡券類型一致，以免無法兌換。\n請妥善保管收到的卡號與密碼，勿將卡號密碼透露給任何人。",
-      "guide": "1. 登入對應的 WebMoney 帳號，確認帳號與地區正確\n2. 進入儲值／兌換入口，準備好帳號與相關資訊\n3. 輸入收到的卡號與密碼，提交兌換\n4. 兌換完成後返回帳戶餘額頁面核對到帳，交易即完成",
-      "notice": null,
-      "image": "/assets/webmoney.webp",
-      "type": "webmoney",
-      "sort_order": 57,
-      "seo_title": "WebMoney 儲值卡 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "WebMoney 儲值卡 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "500円",
-          "price": "36.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "1000円",
-          "price": "55.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "2000円",
-          "price": "110.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "3000円",
-          "price": "168.00",
-          "old_price": null,
-          "sort_order": 3
-        },
-        {
-          "denom": "5000円",
-          "price": "267.00",
-          "old_price": null,
-          "sort_order": 4
-        },
-        {
-          "denom": "10000円",
-          "price": "534.00",
-          "old_price": null,
-          "sort_order": 5
-        }
-      ]
-    },
-    {
-      "id": 61,
-      "category_id": 1,
-      "slug": "cherry-credits",
-      "name": "Cherry Credits CC",
-      "description": "Cherry Credits 點數卡，可用於在支援平台儲值 CC 點數，兌換遊戲、會員及數位內容等服務。\n本商品卡密對應指定平台，購買前請確認您的使用平台與卡券類型一致，以免無法兌換。\n請妥善保管收到的卡號與密碼，勿將卡號密碼透露給任何人。",
-      "guide": "1. 進入對應支援平台的儲值／兌換入口\n2. 確認帳號、平台與卡券類型正確\n3. 輸入收到的卡號與密碼，提交兌換\n4. 兌換完成後返回帳戶餘額或點數頁面核對到帳，交易即完成",
-      "notice": null,
-      "image": "/assets/cherry-credits.webp",
-      "type": "cherry",
-      "sort_order": 58,
-      "seo_title": "Cherry Credits CC 點數卡 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "Cherry Credits CC 點數卡 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認使用平台與卡券類型，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "5,000 CC",
-          "price": "30.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "10,000 CC",
-          "price": "61.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "30,000 CC",
-          "price": "183.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "50,000 CC",
-          "price": "305.00",
-          "old_price": null,
-          "sort_order": 3
-        },
-        {
-          "denom": "100,000 CC",
-          "price": "610.00",
-          "old_price": null,
-          "sort_order": 4
-        }
-      ]
-    },
-    {
-      "id": 62,
-      "category_id": 1,
-      "slug": "lol-kr",
-      "name": "韓服LOL卡",
-      "description": "韓國伺服器《英雄聯盟》（League of Legends）RP 點券儲值卡，僅適用韓服帳號兌換。\n下單後於訂單頁查看卡密，憑卡密於韓服客戶端商店儲值 RP，請依訂單面額選擇對應檔位。\n台服、港澳、北美、歐洲等其他地區帳號無法兌換，購買前請確認帳號伺服器。",
-      "guide": "1. 以韓服《英雄聯盟》帳號登入客戶端，進入商店購買 RP\n2. 確認帳號為韓服，並選擇與所購相同的面額\n3. 選取點數卡／預付卡儲值方式，輸入訂單頁顯示的卡密\n4. 兌換完成後返回 RP 餘額頁面核對到帳，交易即完成",
-      "notice": null,
-      "image": "/assets/lol-kr.webp",
-      "type": "lol_kr",
-      "sort_order": 59,
-      "seo_title": "韓服LOL卡 英雄聯盟 RP 點券 官方卡密｜即買即發｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "韓服英雄聯盟（LOL）RP 點券儲值卡，僅限韓服帳號兌換，即買即發、手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；下單前請確認帳號為韓服及所選面額，如有疑問歡迎聯絡客服查詢。",
-      "plans": [
-        {
-          "denom": "575 RP",
-          "price": "41.00",
-          "old_price": null,
-          "sort_order": 0
-        },
-        {
-          "denom": "1380 RP",
-          "price": "105.00",
-          "old_price": null,
-          "sort_order": 1
-        },
-        {
-          "denom": "2800 RP",
-          "price": "194.00",
-          "old_price": null,
-          "sort_order": 2
-        },
-        {
-          "denom": "4500 RP",
-          "price": "305.00",
-          "old_price": null,
-          "sort_order": 3
-        }
-      ]
-    },
-    {
       "id": 63,
       "category_id": 4,
       "slug": "crossfire-legends-sea",
@@ -3725,7 +3725,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/crossfire-legends-sea.webp",
       "type": "crossfire_legends",
-      "sort_order": 60,
+      "sort_order": 62,
       "seo_title": "Crossfire: Legends CF幣代儲 東南亞服｜官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Crossfire: Legends（CF幣）東南亞／國際官方客戶端代儲，下單填 Player ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方 Level Infinite 客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3789,7 +3789,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/uplive.webp",
       "type": "uplive",
-      "sort_order": 61,
+      "sort_order": 63,
       "seo_title": "UPlive 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "UPlive 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3835,7 +3835,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/17media.webp",
       "type": "17media",
-      "sort_order": 62,
+      "sort_order": 64,
       "seo_title": "17Media 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "17Media 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3899,7 +3899,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/toki-live.webp",
       "type": "toki",
-      "sort_order": 63,
+      "sort_order": 65,
       "seo_title": "Toki 你畫我猜語音聊天 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Toki 你畫我猜語音聊天平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -3963,7 +3963,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/yalla-live.webp",
       "type": "yalla",
-      "sort_order": 64,
+      "sort_order": 66,
       "seo_title": "Yalla Live 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Yalla Live 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -4009,7 +4009,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/miya.webp",
       "type": "miya",
-      "sort_order": 65,
+      "sort_order": 67,
       "seo_title": "MIYA 遇見好聲音 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "MIYA 遇見好聲音平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -4085,7 +4085,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/partying.webp",
       "type": "partying",
-      "sort_order": 66,
+      "sort_order": 68,
       "seo_title": "Partying 伴伴代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Partying 伴伴平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -4137,7 +4137,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/facecast.webp",
       "type": "facecast",
-      "sort_order": 67,
+      "sort_order": 69,
       "seo_title": "FaceCast 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "FaceCast 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -4171,7 +4171,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/firefly-live.webp",
       "type": "firefly",
-      "sort_order": 68,
+      "sort_order": 70,
       "seo_title": "Firefly Live 螢火蟲 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Firefly Live 螢火蟲平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -4223,7 +4223,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/omlet-arcade.webp",
       "type": "omlet",
-      "sort_order": 69,
+      "sort_order": 71,
       "seo_title": "Omlet Arcade 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Omlet Arcade 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -4275,7 +4275,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/lang-live.webp",
       "type": "langlive",
-      "sort_order": 70,
+      "sort_order": 72,
       "seo_title": "浪Live 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "浪Live 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -4339,7 +4339,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/liveme.webp",
       "type": "liveme",
-      "sort_order": 71,
+      "sort_order": 73,
       "seo_title": "LiveMe 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "LiveMe 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -4379,7 +4379,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/bigo-live.webp",
       "type": "bigo",
-      "sort_order": 72,
+      "sort_order": 74,
       "seo_title": "BIGO LIVE 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "BIGO LIVE 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -4437,7 +4437,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/pong-pong.webp",
       "type": "pongpong",
-      "sort_order": 73,
+      "sort_order": 75,
       "seo_title": "Pong Pong 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Pong Pong 平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -4477,7 +4477,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/girls-pact-connect.webp",
       "type": "solaplay",
-      "sort_order": 74,
+      "sort_order": 76,
       "seo_title": "Girls Pact : Connect 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "Girls Pact : Connect（Solaplay Games）平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -4541,7 +4541,7 @@ window.SITE = {
       "notice": null,
       "image": "/assets/where-winds-meet.webp",
       "type": "everstone",
-      "sort_order": 75,
+      "sort_order": 77,
       "seo_title": "燕雲十六聲 長鳴珠代儲｜網易 Everstone｜FPS・Alipay・WeChat(微信)支付",
       "seo_description": "燕雲十六聲（Where Winds Meet）長鳴珠、月卡、戰令與禮包代儲，下單填 UID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
@@ -4629,7 +4629,7 @@ window.SITE = {
       "notice": "This product is a virtual digital good. Once delivered, no refunds or exchanges are provided.\nBefore purchasing, please confirm that your account, region, and platform are correct.\nAfter the card is issued, please redeem it as soon as possible and verify the card code or top-up information.\nIf you encounter any order issues, please keep your order number and contact customer service for assistance.\nThe platform is not responsible for any inability to use the product caused by personal input errors.",
       "image": "/storage/products/01M9MN0PG62DWPZFNE57K2A4R9.png",
       "type": " Yoki",
-      "sort_order": 76,
+      "sort_order": 78,
       "seo_title": "Yoki Coins card｜絕地求生 M 儲值｜即買即發｜UidUid",
       "seo_description": "Yoki Coins  直充儲值，香港 / 澳門適用，支援 PayMe、WeChat Pay、AlipayHK，付款後快速交付，無需登入帳號，安全方便｜UidUid",
       "plans": [
@@ -4675,7 +4675,7 @@ window.SITE = {
       "notice": "本商品為虛擬數位商品，一經交付不設退款及更換。\n購買前請確認帳號、地區與平台是否正確。\n發卡後請盡快領取並核對卡密或儲值資訊。\n如遇訂單異常，請保留訂單編號並聯絡客服處理。\n因個人填寫錯誤導致無法使用，本平台不負擔責任。",
       "image": "/storage/products/01M9MPC3GFF5RE7KVKPFVHGXNY.png",
       "type": "steam",
-      "sort_order": 77,
+      "sort_order": 79,
       "seo_title": "透過uiduid購買Dark Deity7x24小時在線發貨！",
       "seo_description": "Dark Deity (Steam  官方兌換碼｜即買即發｜FPS・Alipay・WeChat(微信)支付",
       "plans": [
