@@ -138,74 +138,6 @@ window.SITE = {
   ],
   "products": [
     {
-      "id": 77,
-      "category_id": 2,
-      "slug": "yoki-gift-card",
-      "name": "Yoki Gift Card",
-      "description": "Yoki is an online voice chat app developed and published by Partyjoy Limited. In Yoki, \nusers can chat, post updates, make new friends, send gifts to each other, and enjoy a relaxed social atmosphere.",
-      "guide": "1. Open the Yoki app.\n2. Select Gift Card on the recharge page.\n3. Enter your Gift Card's 12-digit PIN code in the box shown.\n4. Confirm the recharge amount and click Redeem.\nIf you have any questions, please contact customer service directly within the Yoki app.",
-      "notice": "This product is a virtual digital good. Once delivered, no refunds or exchanges are provided.\nBefore purchasing, please confirm that your account, region, and platform are correct.\nAfter the card is issued, please redeem it as soon as possible and verify the card code or top-up information.\nIf you encounter any order issues, please keep your order number and contact customer service for assistance.\nThe platform is not responsible for any inability to use the product caused by personal input errors.",
-      "image": "/storage/products/01M9MN0PG62DWPZFNE57K2A4R9.png",
-      "type": " Yoki",
-      "sort_order": 0,
-      "seo_title": "Yoki Coins card｜絕地求生 M 儲值｜即買即發｜UidUid",
-      "seo_description": "Yoki Coins  直充儲值，香港 / 澳門適用，支援 PayMe、WeChat Pay、AlipayHK，付款後快速交付，無需登入帳號，安全方便｜UidUid",
-      "plans": [
-        {
-          "denom": "12750 Coins",
-          "price": "7.00",
-          "old_price": "8.00",
-          "sort_order": 0
-        },
-        {
-          "denom": "65875 Coins",
-          "price": "36.00",
-          "old_price": "38.00",
-          "sort_order": 0
-        },
-        {
-          "denom": "131750 Coins",
-          "price": "72.00",
-          "old_price": "76.00",
-          "sort_order": 0
-        },
-        {
-          "denom": "680000 Coins",
-          "price": "340.00",
-          "old_price": "384.00",
-          "sort_order": 0
-        },
-        {
-          "denom": "1360000 Coins",
-          "price": "680.00",
-          "old_price": "765.00",
-          "sort_order": 0
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "category_id": 6,
-      "slug": "dark-deitysteam",
-      "name": "Dark Deity（steam）",
-      "description": "黑暗神祇\n購買黑暗神靈。安全結帳!\n在這款戰術角色扮演遊戲中，帶領一群懷抱夢想的英雄穿越飽受戰火蹂躪的奇幻世界。\n在充滿挑戰的回合製戰鬥中指揮你的部隊，透過深度職業自訂塑造角色成長，並影響這個破碎世界的命運。\n",
-      "guide": "取得codekey！\n在 Steam 上兌換您的代碼，盡情享受您的新遊戲！",
-      "notice": "本商品為虛擬數位商品，一經交付不設退款及更換。\n購買前請確認帳號、地區與平台是否正確。\n發卡後請盡快領取並核對卡密或儲值資訊。\n如遇訂單異常，請保留訂單編號並聯絡客服處理。\n因個人填寫錯誤導致無法使用，本平台不負擔責任。",
-      "image": "/storage/products/01M9MPC3GFF5RE7KVKPFVHGXNY.png",
-      "type": "steam",
-      "sort_order": 0,
-      "seo_title": "透過uiduid購買Dark Deity7x24小時在線發貨！",
-      "seo_description": "Dark Deity (Steam  官方兌換碼｜即買即發｜FPS・Alipay・WeChat(微信)支付",
-      "plans": [
-        {
-          "denom": " Dark Deity激活碼",
-          "price": "190.00",
-          "old_price": null,
-          "sort_order": 0
-        }
-      ]
-    },
-    {
       "id": 1,
       "category_id": 1,
       "slug": "bitcash",
@@ -4684,6 +4616,74 @@ window.SITE = {
           "price": "1336.00",
           "old_price": null,
           "sort_order": 11
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "category_id": 2,
+      "slug": "yoki-gift-card",
+      "name": "Yoki Gift Card",
+      "description": "Yoki is an online voice chat app developed and published by Partyjoy Limited. In Yoki, \nusers can chat, post updates, make new friends, send gifts to each other, and enjoy a relaxed social atmosphere.",
+      "guide": "1. Open the Yoki app.\n2. Select Gift Card on the recharge page.\n3. Enter your Gift Card's 12-digit PIN code in the box shown.\n4. Confirm the recharge amount and click Redeem.\nIf you have any questions, please contact customer service directly within the Yoki app.",
+      "notice": "This product is a virtual digital good. Once delivered, no refunds or exchanges are provided.\nBefore purchasing, please confirm that your account, region, and platform are correct.\nAfter the card is issued, please redeem it as soon as possible and verify the card code or top-up information.\nIf you encounter any order issues, please keep your order number and contact customer service for assistance.\nThe platform is not responsible for any inability to use the product caused by personal input errors.",
+      "image": "/storage/products/01M9MN0PG62DWPZFNE57K2A4R9.png",
+      "type": " Yoki",
+      "sort_order": 76,
+      "seo_title": "Yoki Coins card｜絕地求生 M 儲值｜即買即發｜UidUid",
+      "seo_description": "Yoki Coins  直充儲值，香港 / 澳門適用，支援 PayMe、WeChat Pay、AlipayHK，付款後快速交付，無需登入帳號，安全方便｜UidUid",
+      "plans": [
+        {
+          "denom": "12750 Coins",
+          "price": "7.00",
+          "old_price": "8.00",
+          "sort_order": 0
+        },
+        {
+          "denom": "65875 Coins",
+          "price": "36.00",
+          "old_price": "38.00",
+          "sort_order": 0
+        },
+        {
+          "denom": "131750 Coins",
+          "price": "72.00",
+          "old_price": "76.00",
+          "sort_order": 0
+        },
+        {
+          "denom": "680000 Coins",
+          "price": "340.00",
+          "old_price": "384.00",
+          "sort_order": 0
+        },
+        {
+          "denom": "1360000 Coins",
+          "price": "680.00",
+          "old_price": "765.00",
+          "sort_order": 0
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "category_id": 6,
+      "slug": "dark-deitysteam",
+      "name": "Dark Deity（steam）",
+      "description": "黑暗神祇\n購買黑暗神靈。安全結帳!\n在這款戰術角色扮演遊戲中，帶領一群懷抱夢想的英雄穿越飽受戰火蹂躪的奇幻世界。\n在充滿挑戰的回合製戰鬥中指揮你的部隊，透過深度職業自訂塑造角色成長，並影響這個破碎世界的命運。\n",
+      "guide": "取得codekey！\n在 Steam 上兌換您的代碼，盡情享受您的新遊戲！",
+      "notice": "本商品為虛擬數位商品，一經交付不設退款及更換。\n購買前請確認帳號、地區與平台是否正確。\n發卡後請盡快領取並核對卡密或儲值資訊。\n如遇訂單異常，請保留訂單編號並聯絡客服處理。\n因個人填寫錯誤導致無法使用，本平台不負擔責任。",
+      "image": "/storage/products/01M9MPC3GFF5RE7KVKPFVHGXNY.png",
+      "type": "steam",
+      "sort_order": 77,
+      "seo_title": "透過uiduid購買Dark Deity7x24小時在線發貨！",
+      "seo_description": "Dark Deity (Steam  官方兌換碼｜即買即發｜FPS・Alipay・WeChat(微信)支付",
+      "plans": [
+        {
+          "denom": " Dark Deity激活碼",
+          "price": "190.00",
+          "old_price": null,
+          "sort_order": 0
         }
       ]
     }
