@@ -126,7 +126,7 @@ window.SITE = {
   ],
   "banners": [
     {
-      "image": "/assets/banner-appstore.webp",
+      "image": "/assets/banner-mycard.webp",
       "link": null,
       "sort_order": 0
     },
