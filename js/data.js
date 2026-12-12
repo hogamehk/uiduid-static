@@ -126,7 +126,7 @@ window.SITE = {
   ],
   "banners": [
     {
-      "image": "/assets/banner-mycard.webp",
+      "image": "/assets/banner-itunes-hk.webp",
       "link": null,
       "sort_order": 0
     },
