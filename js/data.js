@@ -4380,6 +4380,94 @@ window.SITE = {
         "sort_order": 15
       }
     ]
+  },
+  {
+    "id": 86,
+    "category_id": 4,
+    "slug": "sd-gundam-g-generation-eternal",
+    "name": "SD鋼彈 G世代 永恆",
+    "description": "SD鋼彈 G世代 永恆遊戲儲值。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
+    "guide": "1. 在本頁選擇面額和數量，按「加入購物車」\n2. 按購物車流程完成購買",
+    "notice": null,
+    "image": "/assets/sd-gundam-g-generation-eternal.webp",
+    "type": "sd_gundam_g_generation_eternal",
+    "sort_order": 71,
+    "seo_title": "購買SD鋼彈 G世代 永恆遊戲儲值｜禮包、鑽石等 12 種面額（HK$7–440）｜FPS・Alipay・WeChat(微信)支付",
+    "seo_description": "購買SD鋼彈 G世代 永恆遊戲儲值，包括 8 至 488 HKD 禮包、1,430 至 10,000 鑽石及 MyCard WebStore限定商品，共 12 種面額，價格 HK$7 至 HK$440。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
+    "plans": [
+      {
+        "denom": "8HKD禮包",
+        "price": "7.00",
+        "old_price": null,
+        "sort_order": 0
+      },
+      {
+        "denom": "23HKD禮包",
+        "price": "21.00",
+        "old_price": null,
+        "sort_order": 1
+      },
+      {
+        "denom": "48HKD禮包",
+        "price": "42.00",
+        "old_price": null,
+        "sort_order": 2
+      },
+      {
+        "denom": "68HKD禮包",
+        "price": "63.00",
+        "old_price": null,
+        "sort_order": 3
+      },
+      {
+        "denom": "148HKD禮包",
+        "price": "125.00",
+        "old_price": null,
+        "sort_order": 4
+      },
+      {
+        "denom": "248HKD禮包",
+        "price": "210.00",
+        "old_price": null,
+        "sort_order": 5
+      },
+      {
+        "denom": "488HKD禮包",
+        "price": "440.00",
+        "old_price": null,
+        "sort_order": 6
+      },
+      {
+        "denom": "1430鑽石",
+        "price": "63.00",
+        "old_price": null,
+        "sort_order": 7
+      },
+      {
+        "denom": "3000鑽石",
+        "price": "125.00",
+        "old_price": null,
+        "sort_order": 8
+      },
+      {
+        "denom": "5000鑽石",
+        "price": "215.00",
+        "old_price": null,
+        "sort_order": 9
+      },
+      {
+        "denom": "10000鑽石",
+        "price": "420.00",
+        "old_price": null,
+        "sort_order": 10
+      },
+      {
+        "denom": "MyCard WebStore限定商品",
+        "price": "23.00",
+        "old_price": null,
+        "sort_order": 11
+      }
+    ]
   }
   ],
   "news": [
