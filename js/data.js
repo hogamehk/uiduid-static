@@ -4180,6 +4180,94 @@ window.SITE = {
         "sort_order": 19
       }
     ]
+  },
+  {
+    "id": 84,
+    "category_id": 4,
+    "slug": "petit-planet",
+    "name": "星布谷地",
+    "description": "星布谷地（Petit Planet）遊戲儲值。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
+    "guide": "1. 在本頁選擇面額和數量，按「加入購物車」\n2. 按購物車流程完成購買",
+    "notice": null,
+    "image": "/assets/petit-planet.webp",
+    "type": "petit_planet",
+    "sort_order": 69,
+    "seo_title": "購買星布谷地遊戲儲值｜星果、種星月卡等 12 種面額（HK$8–620）｜FPS・Alipay・WeChat(微信)支付",
+    "seo_description": "購買星布谷地（Petit Planet）遊戲儲值，包括 60 至 6,480 顆星果(首儲雙倍)、種星月卡及儲值 48 至 203 HKD 商品，共 12 種面額，價格 HK$8 至 HK$620。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
+    "plans": [
+      {
+        "denom": "60顆星果(首儲雙倍)",
+        "price": "8.00",
+        "old_price": null,
+        "sort_order": 0
+      },
+      {
+        "denom": "300顆星果(首儲雙倍)",
+        "price": "36.00",
+        "old_price": null,
+        "sort_order": 1
+      },
+      {
+        "denom": "980顆星果(首儲雙倍)",
+        "price": "98.00",
+        "old_price": null,
+        "sort_order": 2
+      },
+      {
+        "denom": "1980顆星果(首儲雙倍)",
+        "price": "195.00",
+        "old_price": null,
+        "sort_order": 3
+      },
+      {
+        "denom": "3280顆星果(首儲雙倍)",
+        "price": "325.00",
+        "old_price": null,
+        "sort_order": 4
+      },
+      {
+        "denom": "6480顆星果(首儲雙倍)",
+        "price": "620.00",
+        "old_price": null,
+        "sort_order": 5
+      },
+      {
+        "denom": "種星月卡",
+        "price": "22.00",
+        "old_price": null,
+        "sort_order": 6
+      },
+      {
+        "denom": "儲值48HKD商品",
+        "price": "44.00",
+        "old_price": null,
+        "sort_order": 7
+      },
+      {
+        "denom": "儲值78HKD商品",
+        "price": "72.00",
+        "old_price": null,
+        "sort_order": 8
+      },
+      {
+        "denom": "儲值118HKD商品",
+        "price": "108.00",
+        "old_price": null,
+        "sort_order": 9
+      },
+      {
+        "denom": "儲值123HKD商品",
+        "price": "116.00",
+        "old_price": null,
+        "sort_order": 10
+      },
+      {
+        "denom": "儲值203HKD商品",
+        "price": "180.00",
+        "old_price": null,
+        "sort_order": 11
+      }
+    ]
   }
   ],
   "news": [
