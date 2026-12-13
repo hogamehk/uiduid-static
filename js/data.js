@@ -4044,6 +4044,142 @@ window.SITE = {
         "sort_order": 9
       }
     ]
+  },
+  {
+    "id": 83,
+    "category_id": 4,
+    "slug": "sword-of-justice",
+    "name": "逆水寒",
+    "description": "逆水寒（Sword of Justice）遊戲儲值。逆水寒使用 UID 即可儲值。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
+    "guide": "1. 逆水寒使用 UID 即可儲值\n2. 在本頁選擇面額和數量，按「加入購物車」\n3. 按購物車流程完成購買",
+    "notice": null,
+    "image": "/assets/sword-of-justice.webp",
+    "type": "sword_of_justice",
+    "sort_order": 68,
+    "seo_title": "購買逆水寒遊戲儲值｜儲值 10 至 32,900 TWD 共 20 種面額（HK$3–6,975）｜使用 UID 即可儲值｜FPS・Alipay・WeChat(微信)支付",
+    "seo_description": "購買逆水寒（Sword of Justice）遊戲儲值，面額由儲值10TWD商品至儲值32900TWD商品，共 20 種，價格 HK$3 至 HK$6,975。使用 UID 即可儲值。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
+    "plans": [
+      {
+        "denom": "儲值10TWD商品",
+        "price": "3.00",
+        "old_price": null,
+        "sort_order": 0
+      },
+      {
+        "denom": "儲值33TWD商品",
+        "price": "7.00",
+        "old_price": null,
+        "sort_order": 1
+      },
+      {
+        "denom": "儲值59TWD商品",
+        "price": "13.00",
+        "old_price": null,
+        "sort_order": 2
+      },
+      {
+        "denom": "儲值119TWD商品",
+        "price": "26.00",
+        "old_price": null,
+        "sort_order": 3
+      },
+      {
+        "denom": "儲值170TWD商品",
+        "price": "37.00",
+        "old_price": null,
+        "sort_order": 4
+      },
+      {
+        "denom": "儲值230TWD商品",
+        "price": "49.00",
+        "old_price": null,
+        "sort_order": 5
+      },
+      {
+        "denom": "儲值330TWD商品",
+        "price": "70.00",
+        "old_price": null,
+        "sort_order": 6
+      },
+      {
+        "denom": "儲值340TWD商品",
+        "price": "73.00",
+        "old_price": null,
+        "sort_order": 7
+      },
+      {
+        "denom": "儲值490TWD商品",
+        "price": "104.00",
+        "old_price": null,
+        "sort_order": 8
+      },
+      {
+        "denom": "儲值510TWD商品",
+        "price": "109.00",
+        "old_price": null,
+        "sort_order": 9
+      },
+      {
+        "denom": "儲值590TWD商品",
+        "price": "126.00",
+        "old_price": null,
+        "sort_order": 10
+      },
+      {
+        "denom": "儲值790TWD商品",
+        "price": "168.00",
+        "old_price": null,
+        "sort_order": 11
+      },
+      {
+        "denom": "儲值990TWD商品",
+        "price": "210.00",
+        "old_price": null,
+        "sort_order": 12
+      },
+      {
+        "denom": "儲值1630TWD商品",
+        "price": "346.00",
+        "old_price": null,
+        "sort_order": 13
+      },
+      {
+        "denom": "儲值3290TWD商品",
+        "price": "698.00",
+        "old_price": null,
+        "sort_order": 14
+      },
+      {
+        "denom": "儲值5000TWD商品",
+        "price": "1060.00",
+        "old_price": null,
+        "sort_order": 15
+      },
+      {
+        "denom": "儲值7000TWD商品",
+        "price": "1484.00",
+        "old_price": null,
+        "sort_order": 16
+      },
+      {
+        "denom": "儲值10000TWD商品",
+        "price": "2120.00",
+        "old_price": null,
+        "sort_order": 17
+      },
+      {
+        "denom": "儲值16450TWD商品",
+        "price": "3488.00",
+        "old_price": null,
+        "sort_order": 18
+      },
+      {
+        "denom": "儲值32900TWD商品",
+        "price": "6975.00",
+        "old_price": null,
+        "sort_order": 19
+      }
+    ]
   }
   ],
   "news": [
