@@ -188,7 +188,7 @@ function productCard(p, q) {
     var priceRow = first
         ? '<span class="price-now">' + money(first.price) + '</span>' + (first.old_price ? '<span class="price-old">' + money(first.old_price) + '</span>' : '')
         : '';
-    var href = p.slug === 'bitcash' ? 'bitcash.html' : (p.slug === 'lager' ? 'lager.html' : (p.slug === 'last-war-survival' ? 'last-war-survival.html' : (p.slug === 'sword-of-justice' ? 'sword-of-justice.html' : (p.slug === 'petit-planet' ? 'petit-planet.html' : (p.slug === 'sangokushi-senkiban' ? 'sangokushi-senkiban.html' : (p.slug === 'sd-gundam-g-generation-eternal' ? 'sd-gundam-g-generation-eternal.html' : '#/product/' + encodeURIComponent(p.slug)))))));
+    var href = p.slug === 'bitcash' ? 'bitcash.html' : (p.slug === 'lager' ? 'lager.html' : (p.slug === 'last-war-survival' ? 'last-war-survival.html' : (p.slug === 'sword-of-justice' ? 'sword-of-justice.html' : (p.slug === 'petit-planet' ? 'petit-planet.html' : (p.slug === 'sangokushi-senkiban' ? 'sangokushi-senkiban.html' : (p.slug === 'sd-gundam-g-generation-eternal' ? 'sd-gundam-g-generation-eternal.html' : (p.slug === 'kaixin-dou-yifan' ? 'kaixin-dou-yifan.html' : '#/product/' + encodeURIComponent(p.slug))))))));
     return '<a href="' + href + '" class="card">' +
         '<div class="thumb ' + cls + '">' + img + '</div>' +
         '<div class="info"><div class="name">' + highlight(p.name, q) + '</div>' +
@@ -776,6 +776,7 @@ function route() {
         if (decodeURIComponent(p[1]) === 'petit-planet') { location.replace('petit-planet.html'); return; }
         if (decodeURIComponent(p[1]) === 'sangokushi-senkiban') { location.replace('sangokushi-senkiban.html'); return; }
         if (decodeURIComponent(p[1]) === 'sd-gundam-g-generation-eternal') { location.replace('sd-gundam-g-generation-eternal.html'); return; }
+        if (decodeURIComponent(p[1]) === 'kaixin-dou-yifan') { location.replace('kaixin-dou-yifan.html'); return; }
         renderDetail(decodeURIComponent(p[1])); setActiveTab('products');
     }
     else if (p[0] === 'products' && p.length === 2) {
@@ -786,6 +787,7 @@ function route() {
         if (decodeURIComponent(p[1]) === 'petit-planet') { location.replace('petit-planet.html'); return; }
         if (decodeURIComponent(p[1]) === 'sangokushi-senkiban') { location.replace('sangokushi-senkiban.html'); return; }
         if (decodeURIComponent(p[1]) === 'sd-gundam-g-generation-eternal') { location.replace('sd-gundam-g-generation-eternal.html'); return; }
+        if (decodeURIComponent(p[1]) === 'kaixin-dou-yifan') { location.replace('kaixin-dou-yifan.html'); return; }
         renderDetail(decodeURIComponent(p[1])); setActiveTab('products');
     }
     else if (p[0] === 'news' && p.length === 1) { renderNewsList(); setActiveTab(''); }

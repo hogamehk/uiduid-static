@@ -4468,6 +4468,76 @@
           "sort_order": 11
         }
       ]
+    },
+    {
+      "id": 87,
+      "category_id": 4,
+      "slug": "kaixin-dou-yifan",
+      "name": "開心鬥一番",
+      "description": "開心鬥一番遊戲儲值。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
+      "guide": "1. 在本頁選擇面額和數量，按「加入購物車」\n2. 按購物車流程完成購買",
+      "notice": null,
+      "image": "/assets/kaixin-dou-yifan.webp",
+      "type": "kaixin_dou_yifan",
+      "sort_order": 72,
+      "seo_title": "購買開心鬥一番遊戲儲值｜港澳服儲值 9 種面額（HK$15–1,456）｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "購買開心鬥一番遊戲儲值，港澳服儲值1.99商品 至 港澳服儲值199.99商品，共 9 種面額，價格 HK$15 至 HK$1,456。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
+      "plans": [
+        {
+          "denom": "港澳服儲值1.99商品",
+          "price": "15.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "港澳服儲值4.99商品",
+          "price": "36.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "港澳服儲值9.99商品",
+          "price": "72.00",
+          "old_price": null,
+          "sort_order": 2
+        },
+        {
+          "denom": "港澳服儲值12.99商品",
+          "price": "94.00",
+          "old_price": null,
+          "sort_order": 3
+        },
+        {
+          "denom": "港澳服儲值19.99商品",
+          "price": "144.00",
+          "old_price": null,
+          "sort_order": 4
+        },
+        {
+          "denom": "港澳服儲值29.99商品",
+          "price": "216.00",
+          "old_price": null,
+          "sort_order": 5
+        },
+        {
+          "denom": "港澳服儲值49.99商品",
+          "price": "355.00",
+          "old_price": null,
+          "sort_order": 6
+        },
+        {
+          "denom": "港澳服儲值99.99商品",
+          "price": "710.00",
+          "old_price": null,
+          "sort_order": 7
+        },
+        {
+          "denom": "港澳服儲值199.99商品",
+          "price": "1456.00",
+          "old_price": null,
+          "sort_order": 8
+        }
+      ]
     }
     ],
     "news": [
