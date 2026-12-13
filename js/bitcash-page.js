@@ -139,7 +139,7 @@ function bindSidebar() {
 document.getElementById('sideLogo').textContent = siteName;
 document.getElementById('siteLogo').src = logoUrl;
 var year = new Date().getFullYear();
-document.getElementById('footerDisclaimer').innerHTML = '本網站為獨立第三方服務商，與所有遊戲開發商及平台官方均無隸屬關係。<br>© ' + year + ' ' + esc(setting('company', '')) + '. 版權所有。';
+document.getElementById('footerDisclaimer').innerHTML = '本網站與所有遊戲開發商及平台官方均無隸屬關係。<br>© ' + year + ' ' + esc(setting('company', '')) + '. 版權所有。';
 buildSideNav();
 bindSidebar();
 syncBadge();
