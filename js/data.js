@@ -3968,7 +3968,83 @@ window.SITE = {
           "sort_order": 11
         }
       ]
-    }
+    },
+  {
+    "id": 82,
+    "category_id": 4,
+    "slug": "last-war-survival",
+    "name": "Last War: Survival",
+    "description": "Last War: Survival（最後的戰爭）香港遊戲儲值。此商品需登入儲值：需在手機上登入遊戲後，於遊戲內儲值。\n購買前請確認面額與適用地區。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
+    "guide": "1. 此商品需登入儲值：需在手機上登入遊戲後，於遊戲內儲值\n2. 在本頁選擇面額和數量，按「加入購物車」\n3. 適用地區：香港",
+    "notice": null,
+    "image": "/assets/last-war-survival.webp",
+    "type": "lastwar",
+    "sort_order": 67,
+    "seo_title": "購買 Last War: Survival 遊戲儲值 - 香港｜儲值 8 至 780 HKD（HK$8–560）｜需登入儲值｜FPS・Alipay・WeChat(微信)支付",
+    "seo_description": "購買 Last War: Survival（最後的戰爭）香港遊戲儲值，面額由儲值8HKD商品至儲值780HKD商品，共 10 種，價格 HK$8 至 HK$560。此商品需登入儲值：需在手機上登入遊戲後，於遊戲內儲值。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
+    "plans": [
+      {
+        "denom": "儲值8HKD商品",
+        "price": "8.00",
+        "old_price": null,
+        "sort_order": 0
+      },
+      {
+        "denom": "儲值16HKD商品",
+        "price": "14.00",
+        "old_price": null,
+        "sort_order": 1
+      },
+      {
+        "denom": "儲值24HKD商品",
+        "price": "21.00",
+        "old_price": null,
+        "sort_order": 2
+      },
+      {
+        "denom": "儲值31HKD商品",
+        "price": "24.00",
+        "old_price": null,
+        "sort_order": 3
+      },
+      {
+        "denom": "儲值39HKD商品",
+        "price": "30.00",
+        "old_price": null,
+        "sort_order": 4
+      },
+      {
+        "denom": "儲值78HKD商品",
+        "price": "60.00",
+        "old_price": null,
+        "sort_order": 5
+      },
+      {
+        "denom": "儲值153HKD商品",
+        "price": "120.00",
+        "old_price": null,
+        "sort_order": 6
+      },
+      {
+        "denom": "儲值200HKD商品",
+        "price": "147.00",
+        "old_price": null,
+        "sort_order": 7
+      },
+      {
+        "denom": "儲值390HKD商品",
+        "price": "280.00",
+        "old_price": null,
+        "sort_order": 8
+      },
+      {
+        "denom": "儲值780HKD商品",
+        "price": "560.00",
+        "old_price": null,
+        "sort_order": 9
+      }
+    ]
+  }
   ],
   "news": [
     {

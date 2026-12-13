@@ -188,7 +188,7 @@ function productCard(p, q) {
     var priceRow = first
         ? '<span class="price-now">' + money(first.price) + '</span>' + (first.old_price ? '<span class="price-old">' + money(first.old_price) + '</span>' : '')
         : '';
-    var href = p.slug === 'bitcash' ? 'bitcash.html' : (p.slug === 'lager' ? 'lager.html' : '#/product/' + encodeURIComponent(p.slug));
+    var href = p.slug === 'bitcash' ? 'bitcash.html' : (p.slug === 'lager' ? 'lager.html' : (p.slug === 'last-war-survival' ? 'last-war-survival.html' : '#/product/' + encodeURIComponent(p.slug)));
     return '<a href="' + href + '" class="card">' +
         '<div class="thumb ' + cls + '">' + img + '</div>' +
         '<div class="info"><div class="name">' + highlight(p.name, q) + '</div>' +
@@ -771,11 +771,13 @@ function route() {
     else if (p[0] === 'product' && p.length === 2) {
         if (decodeURIComponent(p[1]) === 'bitcash') { location.replace('bitcash.html'); return; }
         if (decodeURIComponent(p[1]) === 'lager') { location.replace('lager.html'); return; }
+        if (decodeURIComponent(p[1]) === 'last-war-survival') { location.replace('last-war-survival.html'); return; }
         renderDetail(decodeURIComponent(p[1])); setActiveTab('products');
     }
     else if (p[0] === 'products' && p.length === 2) {
         if (decodeURIComponent(p[1]) === 'bitcash') { location.replace('bitcash.html'); return; }
         if (decodeURIComponent(p[1]) === 'lager') { location.replace('lager.html'); return; }
+        if (decodeURIComponent(p[1]) === 'last-war-survival') { location.replace('last-war-survival.html'); return; }
         renderDetail(decodeURIComponent(p[1])); setActiveTab('products');
     }
     else if (p[0] === 'news' && p.length === 1) { renderNewsList(); setActiveTab(''); }
