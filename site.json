@@ -4538,6 +4538,58 @@
           "sort_order": 8
         }
       ]
+    },
+    {
+      "id": 88,
+      "category_id": 1,
+      "slug": "valorant-tw",
+      "name": "特戰英豪",
+      "description": "特戰英豪遊戲點卡。\n帳號限定區：台服。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
+      "guide": "1. 在本頁選擇面額和數量，按「加入購物車」\n2. 按購物車流程完成購買",
+      "notice": null,
+      "image": "/assets/valorant-tw.webp",
+      "type": "valorant_tw",
+      "sort_order": 73,
+      "seo_title": "購買特戰英豪遊戲點卡｜台服 6 種面額（HK$36–663）｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "購買特戰英豪遊戲點卡，帳號限定區：台服。儲值150TWD Riot Cash (460VP) 至 儲值3000TWD Riot Cash (10600VP)，共 6 種面額，價格 HK$36 至 HK$663。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
+      "plans": [
+        {
+          "denom": "儲值150TWD Riot Cash (460VP)",
+          "price": "36.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "儲值300TWD Riot Cash (930VP)",
+          "price": "70.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "儲值500TWD Riot Cash (1600VP)",
+          "price": "113.00",
+          "old_price": null,
+          "sort_order": 2
+        },
+        {
+          "denom": "儲值1000TWD Riot Cash (3300VP)",
+          "price": "221.00",
+          "old_price": null,
+          "sort_order": 3
+        },
+        {
+          "denom": "儲值1490TWD Riot Cash (5050VP)",
+          "price": "331.00",
+          "old_price": null,
+          "sort_order": 4
+        },
+        {
+          "denom": "儲值3000TWD Riot Cash (10600VP)",
+          "price": "663.00",
+          "old_price": null,
+          "sort_order": 5
+        }
+      ]
     }
   ],
   "news": [
