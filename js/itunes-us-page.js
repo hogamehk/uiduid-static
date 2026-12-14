@@ -73,7 +73,9 @@ function bindDetail(p) {
         pills.innerHTML = picked.length ? picked.map(function (x) { return '<span class="bar-pill">' + esc(x.denom) + ' × ' + x.q + '</span>'; }).join('') : '<span class="bar-pill idle">未選擇面額</span>';
         kindsLabel.textContent = kinds; qtyLabel.textContent = totalQty;
         var curQ = current ? (sel[current] || 0) : 0; qtyNum.textContent = curQ; minus.disabled = curQ <= 0;
-        totalPrice.textContent = 'HK$' + total.toLocaleString('en-US', { maximumFractionDigits: 0 });
+        var roundedTotal = Math.round(total * 100) / 100;
+        var hasCents = Math.abs(roundedTotal - Math.round(roundedTotal)) > 1e-9;
+        totalPrice.textContent = 'HK$' + roundedTotal.toLocaleString('en-US', hasCents ? { minimumFractionDigits: 2, maximumFractionDigits: 2 } : { maximumFractionDigits: 0 });
         btn.disabled = totalQty === 0;
     }
     cards.forEach(function (card) { card.addEventListener('click', function () { var m = meta(card); current = m.id; if (!(sel[m.id] > 0)) sel[m.id] = 1; render(); }); });

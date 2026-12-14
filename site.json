@@ -2974,22 +2974,88 @@
       "seo_description": "iTunes Gift Card 美國 官方卡密，即買即發，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；購買前請確認帳號、地區與平台，如有疑問歡迎聯絡客服查詢。",
       "plans": [
         {
-          "denom": "25 美元",
-          "price": "230.00",
+          "denom": "Apple Gift Card3美元",
+          "price": "31.00",
           "old_price": null,
           "sort_order": 0
         },
         {
-          "denom": "50 美元",
-          "price": "460.00",
+          "denom": "Apple Gift Card5美元",
+          "price": "48.70",
           "old_price": null,
           "sort_order": 1
         },
         {
-          "denom": "100 美元",
-          "price": "887.00",
+          "denom": "Apple Gift Card10美元",
+          "price": "84.00",
           "old_price": null,
           "sort_order": 2
+        },
+        {
+          "denom": "Apple Gift Card15美元",
+          "price": "150.00",
+          "old_price": null,
+          "sort_order": 3
+        },
+        {
+          "denom": "Apple Gift Card25美元",
+          "price": "238.00",
+          "old_price": null,
+          "sort_order": 4
+        },
+        {
+          "denom": "Apple Gift Card50美元",
+          "price": "475.00",
+          "old_price": null,
+          "sort_order": 5
+        },
+        {
+          "denom": "Apple Gift Card100美元",
+          "price": "915.00",
+          "old_price": null,
+          "sort_order": 6
+        },
+        {
+          "denom": "iTunes Gift Card3美元",
+          "price": "31.00",
+          "old_price": null,
+          "sort_order": 7
+        },
+        {
+          "denom": "iTunes Gift Card5美元",
+          "price": "48.70",
+          "old_price": null,
+          "sort_order": 8
+        },
+        {
+          "denom": "iTunes Gift Card10美元",
+          "price": "84.00",
+          "old_price": null,
+          "sort_order": 9
+        },
+        {
+          "denom": "iTunes Gift Card15美元",
+          "price": "150.00",
+          "old_price": null,
+          "sort_order": 10
+        },
+        {
+          "denom": "iTunes Gift Card25美元",
+          "price": "238.00",
+          "old_price": null,
+          "sort_order": 11
+        },
+        {
+          "denom": "iTunes Gift Card50美元",
+          "price": "475.00",
+          "old_price": null,
+          "sort_order": 12
+        },
+        {
+          "denom": "iTunes Gift Card100美元",
+          "price": "915.00",
+          "old_price": null,
+          "sort_order": 13
         }
       ]
     },

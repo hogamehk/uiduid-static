@@ -17,6 +17,15 @@ function linkify(text) {
     });
 }
 function money(n) { return 'HK$' + Math.round(Number(n) || 0).toLocaleString('en-US'); }
+/* iTunes Gift Card 美國（pid 42）有 HK$48.70 等帶小數的售價：只有購物車含此商品時才顯示小數，其餘商品維持整數顯示。 */
+var CENTS_PIDS = ['42'];
+function moneyCents(n) {
+    var v = Math.round((Number(n) || 0) * 100) / 100;
+    if (Math.abs(v - Math.round(v)) < 1e-9) return money(v);
+    return 'HK$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+function lineMoney(l) { return CENTS_PIDS.indexOf(String(l.pid)) !== -1 ? moneyCents(l.price * l.qty) : money(l.price * l.qty); }
+function cartMoney(cart, total) { return cart.some(function (l) { return CENTS_PIDS.indexOf(String(l.pid)) !== -1; }) ? moneyCents(total) : money(total); }
 function resolveImg(u) {
     u = String(u == null ? '' : u).trim();
     if (!u) return '';
@@ -530,13 +539,13 @@ function renderCart() {
         return '<div class="cart-item" data-pid="' + esc(l.pid) + '" data-plan="' + esc(l.planId) + '" data-price="' + esc(l.price) + '">' +
             '<div class="thumb">' + img + '</div>' +
             '<div class="ci-body"><div class="ci-name">' + esc(l.name) + '</div><div class="ci-denom">' + esc(l.denom) + '</div>' +
-            '<div class="ci-row"><span class="ci-price">' + money(l.price * l.qty) + '</span>' +
+            '<div class="ci-row"><span class="ci-price">' + lineMoney(l) + '</span>' +
             '<div class="ci-qty"><button type="button" class="qty-btn minus" aria-label="減少" ' + (l.qty <= 1 ? 'disabled' : '') + '>−</button><span class="qty-num">' + l.qty + '</span><button type="button" class="qty-btn plus" aria-label="增加">＋</button></div></div></div>' +
             '<button type="button" class="ci-del" data-name="' + esc(l.name + ' ' + l.denom) + '">移除</button></div>';
     }).join('');
 
     var coRows = cart.map(function (l) {
-        return '<div class="co-row" data-pid="' + esc(l.pid) + '" data-plan="' + esc(l.planId) + '"><span class="r-name">' + esc(l.name) + '</span><span class="r-plan">' + esc(l.denom) + ' × ' + l.qty + '</span><span class="r-sub">' + money(l.price * l.qty) + '</span></div>';
+        return '<div class="co-row" data-pid="' + esc(l.pid) + '" data-plan="' + esc(l.planId) + '"><span class="r-name">' + esc(l.name) + '</span><span class="r-plan">' + esc(l.denom) + ' × ' + l.qty + '</span><span class="r-sub">' + lineMoney(l) + '</span></div>';
     }).join('');
 
     var qr = '';
@@ -545,10 +554,10 @@ function renderCart() {
         '<div class="detail-sticky"><div class="all-nav"><a class="back" href="#/" aria-label="返回">‹</a><h2>購物車</h2></div></div>' +
         '<div class="cart-list">' + rows +
         '<button type="button" class="btn btn-ghost btn-block" id="btnClear">清空購物車</button></div>' +
-        '<div class="cart-bar"><div class="bar-info"><div class="bar-total-label">共 <b>' + qty + '</b> 件</div><div class="bar-total-price">' + money(total) + '</div></div>' +
+        '<div class="cart-bar"><div class="bar-info"><div class="bar-total-label">共 <b>' + qty + '</b> 件</div><div class="bar-total-price">' + cartMoney(cart, total) + '</div></div>' +
         '<button type="button" class="btn btn-buy" id="btnCheckout">去結算</button></div>' +
         '<div class="modal-mask" id="checkoutModal" style="display:none"><div class="co-box"><div class="co-head"><span class="co-title">確定購買商品</span><button type="button" class="co-close" id="coClose" aria-label="關閉">×</button></div>' +
-        '<div class="co-body"><div class="co-card"><div class="co-list">' + coRows + '</div><div class="co-sum"><span>共 <b>' + qty + '</b> 件</span><span class="co-total">' + money(total) + '</span></div></div>' +
+        '<div class="co-body"><div class="co-card"><div class="co-list">' + coRows + '</div><div class="co-sum"><span>共 <b>' + qty + '</b> 件</span><span class="co-total">' + cartMoney(cart, total) + '</span></div></div>' +
         '<div class="co-tags"><span class="co-tag">即買即發</span><span class="co-tag">確認付款後 15 分鐘內即可取到</span></div>' +
         '<label class="co-agree"><input type="checkbox" id="coAgree"><span>我確認已滿 18 歲，並完整查閱了 <a href="#/terms" style="color:var(--brand);">使用條款</a> 與 <a href="#/policy" style="color:var(--brand);">隱私權政策</a> 的完整資訊。購買後不設退款與更換。</span></label>' +
         '<div class="co-contact"><button type="button" class="co-btn wa" id="coWhatsapp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.15-1.5A9.9 9.9 0 1 0 12.04 2Zm0 18.1c-1.66 0-3.3-.45-4.72-1.3l-.34-.2-3.03.89.9-2.95-.22-.36a8.1 8.1 0 1 1 7.41 3.92Zm4.58-6.24c-.25-.13-1.47-.72-1.7-.8-.23-.08-.4-.12-.57.13-.17.25-.65.8-.8.97-.15.17-.3.19-.55.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.3.37-.45.12-.15.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.13-.57-1.37-.78-1.88-.2-.49-.42-.42-.57-.42h-.49c-.17 0-.42.06-.64.3-.22.25-.84.82-.84 2.01 0 1.19.87 2.33.99 2.49.12.17 1.71 2.62 4.14 3.67.58.25 1.03.39 1.38.5.58.18 1.1.16 1.51.1.46-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"/></svg><span>WhatsApp 聯絡</span></button>' +
@@ -665,10 +674,10 @@ function bindCart() {
 
     function buildWaText() {
         var cart = loadCart();
-        var lines = cart.map(function (l, i) { return (i + 1) + '. ' + l.name + '｜' + l.denom + ' × ' + l.qty + '｜' + money(l.price * l.qty); });
+        var lines = cart.map(function (l, i) { return (i + 1) + '. ' + l.name + '｜' + l.denom + ' × ' + l.qty + '｜' + lineMoney(l); });
         var qty = cart.reduce(function (a, l) { return a + l.qty; }, 0);
         var total = cart.reduce(function (a, l) { return a + l.price * l.qty; }, 0);
-        return '訂購商品：\n' + lines.join('\n') + '\n共 ' + qty + ' 件，總計 ' + money(total);
+        return '訂購商品：\n' + lines.join('\n') + '\n共 ' + qty + ' 件，總計 ' + cartMoney(cart, total);
     }
     document.getElementById('coWhatsapp').addEventListener('click', function () {
         if (!needAgree()) return;
@@ -721,17 +730,17 @@ function refreshCartDOM() {
         var item = document.querySelector('.cart-item[data-pid="' + CSS.escape(l.pid) + '"][data-plan="' + CSS.escape(l.planId) + '"]');
         if (!item) return;
         item.querySelector('.qty-num').textContent = l.qty;
-        item.querySelector('.ci-price').textContent = money(l.price * l.qty);
+        item.querySelector('.ci-price').textContent = lineMoney(l);
         var minus = item.querySelector('.qty-btn.minus'); if (minus) minus.disabled = l.qty <= 1;
         var coRow = document.querySelector('.co-row[data-pid="' + CSS.escape(l.pid) + '"][data-plan="' + CSS.escape(l.planId) + '"]');
-        if (coRow) { coRow.querySelector('.r-plan').textContent = l.denom + ' × ' + l.qty; coRow.querySelector('.r-sub').textContent = money(l.price * l.qty); }
+        if (coRow) { coRow.querySelector('.r-plan').textContent = l.denom + ' × ' + l.qty; coRow.querySelector('.r-sub').textContent = lineMoney(l); }
     });
     var qty = cart.reduce(function (a, l) { return a + l.qty; }, 0);
     var total = cart.reduce(function (a, l) { return a + l.price * l.qty; }, 0);
     var barQty = document.querySelector('.bar-total-label b'), barTotal = document.querySelector('.bar-total-price');
-    if (barQty) barQty.textContent = qty; if (barTotal) barTotal.textContent = money(total);
+    if (barQty) barQty.textContent = qty; if (barTotal) barTotal.textContent = cartMoney(cart, total);
     var coQty = document.querySelector('.co-sum b'), coTotal = document.querySelector('.co-total');
-    if (coQty) coQty.textContent = qty; if (coTotal) coTotal.textContent = money(total);
+    if (coQty) coQty.textContent = qty; if (coTotal) coTotal.textContent = cartMoney(cart, total);
 }
 
 /* ---------------- 側欄 / 路由 ---------------- */
