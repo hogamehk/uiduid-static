@@ -499,6 +499,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://uiduid.store/apple-store-hk.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://uiduid.store/apple-store-tw.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://uiduid.store/faq.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>

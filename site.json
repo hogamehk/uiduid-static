@@ -4656,6 +4656,80 @@
           "sort_order": 5
         }
       ]
+    },
+    {
+      "id": 89,
+      "category_id": 2,
+      "slug": "apple-store-hk",
+      "name": "香港Apple Store 禮品卡",
+      "description": "香港Apple Store 禮品卡。\n僅可在 Apple Store 線上商店兌換使用，Apple Store 禮品卡可於 Apple Store 零售店、Apple Store 網上商店、Apple Store 線上商店，無法在 iTunes Music Store 或 App Store 兌換使用。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
+      "guide": "1. 在本頁選擇面額和數量，按「加入購物車」\n2. 按購物車流程完成購買",
+      "notice": null,
+      "image": "/assets/apple-store-hk.webp",
+      "type": "apple_store_hk",
+      "sort_order": 74,
+      "seo_title": "購買香港Apple Store 禮品卡 - 200點 至 1000點（HK$210–HK$1030）｜Gift Card 禮品卡｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "購買香港Apple Store 禮品卡，面額 200點、500點、1000點，共 3 種面額，價格 HK$210 至 HK$1030（HKD）。僅可在 Apple Store 線上商店兌換使用，Apple Store 禮品卡可於 Apple Store 零售店、Apple Store 網上商店、Apple Store 線上商店，無法在 iTunes Music Store 或 App Store 兌換使用。UidUid 直接銷售，支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
+      "plans": [
+        {
+          "denom": "200點",
+          "price": "210.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "500點",
+          "price": "515.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "1000點",
+          "price": "1030.00",
+          "old_price": null,
+          "sort_order": 2
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "category_id": 2,
+      "slug": "apple-store-tw",
+      "name": "台灣Apple Store 禮品卡",
+      "description": "台灣Apple Store 禮品卡。\n僅可在 Apple Store 線上商店兌換使用，Apple Store 禮品卡可用於 Apple 直營店、Apple Store 線上商店，無法在 iTunes Music Store 或 App Store 兌換使用。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
+      "guide": "1. 在本頁選擇面額和數量，按「加入購物車」\n2. 按購物車流程完成購買",
+      "notice": null,
+      "image": "/assets/apple-store-tw.webp",
+      "type": "apple_store_tw",
+      "sort_order": 75,
+      "seo_title": "購買台灣Apple Store 禮品卡 - 1000點 至 10000點（HK$275–HK$2730）｜Gift Card 禮品卡｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "購買台灣Apple Store 禮品卡，面額 1000點、3000點、5000點、10000點，共 4 種面額，價格 HK$275 至 HK$2730（HKD）。僅可在 Apple Store 線上商店兌換使用，Apple Store 禮品卡可用於 Apple 直營店、Apple Store 線上商店，無法在 iTunes Music Store 或 App Store 兌換使用。UidUid 直接銷售，支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
+      "plans": [
+        {
+          "denom": "1000點",
+          "price": "275.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "3000點",
+          "price": "825.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "5000點",
+          "price": "1375.00",
+          "old_price": null,
+          "sort_order": 2
+        },
+        {
+          "denom": "10000點",
+          "price": "2730.00",
+          "old_price": null,
+          "sort_order": 3
+        }
+      ]
     }
   ],
   "news": [
