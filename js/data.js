@@ -1,14 +1,14 @@
 window.SITE = {
   "settings": {
     "site_name": "UidUid.Store",
-    "site_description": "UidUid 提供遊戲點卡、禮品卡、遊戲儲值、會員訂閱等正品代購，即買即發。",
+    "site_description": "UidUid 直接銷售遊戲點卡、禮品卡、遊戲儲值及會員訂閱，即買即發。",
     "whatsapp": "85292099527",
     "whatsapp_link": "https://wa.me/85292099527",
     "wechat": "HOGAME",
     "email": "cs@uiduid.com",
     "company": "HOGAME ONLINE ENTERTAINMENT LIMITED",
     "seo_home_title": "UidUid 點卡商店｜遊戲點卡・禮品卡・儲值卡・會員訂閱 即買即發",
-    "seo_home_desc": "UidUid 提供遊戲點卡、禮品卡、遊戲儲值、會員訂閱等正品代購，即買即發；支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付，地區齊全、手續簡單，如有疑問歡迎聯絡客服。",
+    "seo_home_desc": "UidUid 直接銷售遊戲點卡、禮品卡、遊戲儲值及會員訂閱，即買即發；支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付，地區齊全、手續簡單，如有疑問歡迎聯絡客服。",
     "seo_products_title_suffix": " · UidUid 點卡商店",
     "seo_products_desc": "UidUid {name}線上選購，即買即發；支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付，詳情可聯絡客服。",
     "seo_news_title": "最新公告與資訊 · UidUid",
@@ -252,7 +252,7 @@ window.SITE = {
       "category_id": 4,
       "slug": "kingshot",
       "name": "Kingshot",
-      "description": "Kingshot（對應伺服器）代儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由客服代為儲值對應的HKD 禮包。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請保留訂單編號聯絡客服處理。",
+      "description": "Kingshot（對應伺服器）儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由 UidUid 完成儲值對應的HKD 禮包。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請聯絡客服處理。",
       "guide": "1. 於遊戲內查詢並確認您的角色 UID、角色名稱與所屬伺服器\n2. 結帳時於備註填寫正確的 UID、角色名稱與伺服器資訊\n3. 客服核對資訊無誤後，代為儲值對應的HKD 禮包\n4. 儲值完成後請於遊戲內郵件或餘額頁面查收，交易即完成",
       "notice": null,
       "image": "/assets/kingshot.webp",
@@ -324,7 +324,7 @@ window.SITE = {
       "name": "MyCard（台灣）",
       "description": "這是MyCard台灣版本，可以儲值進去你的MyCard會員賬戶！\nMyCard為華人地區最受歡迎的遊戲及數位內容點數卡，\n與數千款遊戲及數位娛樂服務合作，致力提供多元且安心的支付體驗。\n請妥善保管好您購買的卡號/密碼，請勿將卡號密碼告訴任何人。",
       "guide": "1.登入所需遊戲儲值官網\n2.確認好遊戲伺服器和角色名後兌換所需項目\n3.輸入\"儲值卡號和密碼\" 兌換，兌換完成後查收即可\n4.交易完成",
-      "notice": "本商品為虛擬數位商品，一經交付不設退款及更換。\n購買前請確認帳號、地區與平台是否正確。\n發卡後請盡快領取並核對卡密或儲值資訊。\n如遇訂單異常，請保留訂單編號並聯絡客服處理。\n因個人填寫錯誤導致無法使用，本平台不負擔責任。\n感謝你的購買！\n",
+      "notice": "本商品為虛擬數位商品，一經交付不設退款及更換。\n購買前請確認帳號、地區與平台是否正確。\n發卡後請盡快領取並核對卡密或儲值資訊。\n因個人填寫錯誤導致無法使用，本平台不負擔責任。\n感謝你的購買！\n",
       "image": "/assets/mycard.webp",
       "type": "mycard_tw",
       "sort_order": 3,
@@ -464,9 +464,9 @@ window.SITE = {
       "category_id": 4,
       "slug": "pubg-mobile",
       "name": "PUBG MOBILE",
-      "description": "PUBG MOBILE（對應伺服器）代儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由客服代為儲值對應的UC 點數。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請保留訂單編號聯絡客服處理。",
+      "description": "PUBG MOBILE（對應伺服器）儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由 UidUid 完成儲值對應的UC 點數。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請聯絡客服處理。",
       "guide": "1. 於遊戲內查詢並確認您的角色 UID、角色名稱與所屬伺服器\n2. 結帳時於備註填寫正確的 UID、角色名稱與伺服器資訊\n3. 客服核對資訊無誤後，代為儲值對應的UC 點數\n4. 儲值完成後請於遊戲內郵件或餘額頁面查收，交易即完成",
-      "notice": "本商品為虛擬數位商品，一經交付不設退款及更換。\n購買前請確認帳號、地區與平台是否正確。\n發卡後請盡快領取並核對卡密或儲值資訊。\n如遇訂單異常，請保留訂單編號並聯絡客服處理。\n因個人填寫錯誤導致無法使用，本平台不負擔責任。",
+      "notice": "本商品為虛擬數位商品，一經交付不設退款及更換。\n購買前請確認帳號、地區與平台是否正確。\n發卡後請盡快領取並核對卡密或儲值資訊。\n因個人填寫錯誤導致無法使用，本平台不負擔責任。",
       "image": "/storage/products/01M9GNB89S3KGYJ93MEHAHW5YK.png",
       "type": "PUBG MOBILE",
       "sort_order": 4,
@@ -1826,7 +1826,7 @@ window.SITE = {
       "category_id": 4,
       "slug": "mhr",
       "name": "怪物獵人：旅人",
-      "description": "怪物獵人：旅人（對應伺服器）代儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由客服代為儲值對應的赤翎幣。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請保留訂單編號聯絡客服處理。",
+      "description": "怪物獵人：旅人（對應伺服器）儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由 UidUid 完成儲值對應的赤翎幣。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請聯絡客服處理。",
       "guide": "1. 於遊戲內查詢並確認您的角色 UID、角色名稱與所屬伺服器\n2. 結帳時於備註填寫正確的 UID、角色名稱與伺服器資訊\n3. 客服核對資訊無誤後，代為儲值對應的赤翎幣\n4. 儲值完成後請於遊戲內郵件或餘額頁面查收，交易即完成",
       "notice": null,
       "image": "/assets/mhr.webp",
@@ -2608,7 +2608,7 @@ window.SITE = {
       "category_id": 3,
       "slug": "hok",
       "name": "Honor of Kings",
-      "description": "Honor of Kings（王者榮耀國際版）（國際服）代儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由客服代為儲值對應的Tokens 代幣與對應禮包。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請保留訂單編號聯絡客服處理。",
+      "description": "Honor of Kings（王者榮耀國際版）（國際服）儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由 UidUid 完成儲值對應的Tokens 代幣與對應禮包。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請聯絡客服處理。",
       "guide": "1. 於遊戲內查詢並確認您的角色 UID、角色名稱與所屬伺服器\n2. 結帳時於備註填寫正確的 UID、角色名稱與伺服器資訊\n3. 客服核對資訊無誤後，代為儲值對應的Tokens 代幣與對應禮包\n4. 儲值完成後請於遊戲內郵件或餘額頁面查收，交易即完成",
       "notice": null,
       "image": "/assets/hok.webp",
@@ -2696,7 +2696,7 @@ window.SITE = {
       "category_id": 3,
       "slug": "dn",
       "name": "龍之谷：經典再現",
-      "description": "龍之谷：經典再現（對應伺服器）代儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由客服代為儲值對應的Gems 鑽石。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請保留訂單編號聯絡客服處理。",
+      "description": "龍之谷：經典再現（對應伺服器）儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由 UidUid 完成儲值對應的Gems 鑽石。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請聯絡客服處理。",
       "guide": "1. 於遊戲內查詢並確認您的角色 UID、角色名稱與所屬伺服器\n2. 結帳時於備註填寫正確的 UID、角色名稱與伺服器資訊\n3. 客服核對資訊無誤後，代為儲值對應的Gems 鑽石\n4. 儲值完成後請於遊戲內郵件或餘額頁面查收，交易即完成",
       "notice": null,
       "image": "/assets/dragon-nest.webp",
@@ -2778,7 +2778,7 @@ window.SITE = {
       "category_id": 3,
       "slug": "valorant-my",
       "name": "VALORANT（馬來服）",
-      "description": "VALORANT（馬來服）代儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由客服代為儲值對應的VP 點數。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請保留訂單編號聯絡客服處理。",
+      "description": "VALORANT（馬來服）儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由 UidUid 完成儲值對應的VP 點數。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請聯絡客服處理。",
       "guide": "1. 於遊戲內查詢並確認您的角色 UID、角色名稱與所屬伺服器\n2. 結帳時於備註填寫正確的 UID、角色名稱與伺服器資訊\n3. 客服核對資訊無誤後，代為儲值對應的VP 點數\n4. 儲值完成後請於遊戲內郵件或餘額頁面查收，交易即完成",
       "notice": null,
       "image": "/assets/valorant.webp",
@@ -2830,7 +2830,7 @@ window.SITE = {
       "category_id": 3,
       "slug": "valorant-hk",
       "name": "VALORANT（港服）",
-      "description": "VALORANT（港服）代儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由客服代為儲值對應的VP 點數。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請保留訂單編號聯絡客服處理。",
+      "description": "VALORANT（港服）儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由 UidUid 完成儲值對應的VP 點數。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請聯絡客服處理。",
       "guide": "1. 於遊戲內查詢並確認您的角色 UID、角色名稱與所屬伺服器\n2. 結帳時於備註填寫正確的 UID、角色名稱與伺服器資訊\n3. 客服核對資訊無誤後，代為儲值對應的VP 點數\n4. 儲值完成後請於遊戲內郵件或餘額頁面查收，交易即完成",
       "notice": null,
       "image": "/assets/valorant.webp",
@@ -3056,7 +3056,7 @@ window.SITE = {
       "category_id": 4,
       "slug": "whiteout",
       "name": "寒霜啟示錄",
-      "description": "寒霜啟示錄（Whiteout Survival）（對應伺服器）代儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由客服代為儲值對應的HKD 禮包。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請保留訂單編號聯絡客服處理。",
+      "description": "寒霜啟示錄（Whiteout Survival）（對應伺服器）儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由 UidUid 完成儲值對應的HKD 禮包。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請聯絡客服處理。",
       "guide": "1. 於遊戲內查詢並確認您的角色 UID、角色名稱與所屬伺服器\n2. 結帳時於備註填寫正確的 UID、角色名稱與伺服器資訊\n3. 客服核對資訊無誤後，代為儲值對應的HKD 禮包\n4. 儲值完成後請於遊戲內郵件或餘額頁面查收，交易即完成",
       "notice": null,
       "image": "/assets/whiteout.webp",
@@ -3132,7 +3132,7 @@ window.SITE = {
       "category_id": 4,
       "slug": "lordrush",
       "name": "Lordrush",
-      "description": "Lordrush（對應伺服器）代儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由客服代為儲值對應的HKD 禮包。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請保留訂單編號聯絡客服處理。",
+      "description": "Lordrush（對應伺服器）儲值服務，無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由 UidUid 完成儲值對應的HKD 禮包。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號。\n如對訂單或到帳狀況有疑問，請聯絡客服處理。",
       "guide": "1. 於遊戲內查詢並確認您的角色 UID、角色名稱與所屬伺服器\n2. 結帳時於備註填寫正確的 UID、角色名稱與伺服器資訊\n3. 客服核對資訊無誤後，代為儲值對應的HKD 禮包\n4. 儲值完成後請於遊戲內郵件或餘額頁面查收，交易即完成",
       "notice": null,
       "image": "/assets/lordrush.webp",
@@ -3268,7 +3268,7 @@ window.SITE = {
       "category_id": 2,
       "slug": "chatgpt",
       "name": "OpenAI ChatGPT",
-      "description": "OpenAI ChatGPT 平台額度代充，可用於升級 ChatGPT 訂閱或扣抵平台服務。\n下單前請確認提供的OpenAI 帳號可正常登入、地區支援對應方案；額度一經充入不設退款。\n如對到帳狀況有疑問，請保留訂單編號聯絡客服。",
+      "description": "OpenAI ChatGPT 平台額度，可用於升級 ChatGPT 訂閱或扣抵平台服務。\n下單前請確認提供的OpenAI 帳號可正常登入、地區支援對應方案；額度一經充入不設退款。\n如對到帳狀況有疑問，請聯絡客服。",
       "guide": "1. 結帳時按客服指示提供可正常登入的OpenAI ChatGPT帳號資訊\n2. 客服核對額度面額與帳號地區後代為充值\n3. 充值完成後重新登入OpenAI ChatGPT，於帳戶餘額或訂閱頁面確認\n4. 確認額度生效後交易完成",
       "notice": null,
       "image": "/assets/chatgpt.webp",
@@ -3332,7 +3332,7 @@ window.SITE = {
       "category_id": 7,
       "slug": "aqy",
       "name": "愛奇藝 (香港)",
-      "description": "愛奇藝會員代訂閱服務，提供黃金／鑽石會員對應時長方案，開通後可解鎖平台對應的內容觀看或使用權限。\n下單前請確認提供的帳號可正常登入、地區支援該方案；訂閱一經開通不設退款。\n如開通進度有疑問，請保留訂單編號聯絡客服。",
+      "description": "愛奇藝會員訂閱，提供黃金／鑽石會員對應時長方案，開通後可解鎖平台對應的內容觀看或使用權限。\n下單前請確認提供的帳號可正常登入、地區支援該方案；訂閱一經開通不設退款。\n如開通進度有疑問，請聯絡客服。",
       "guide": "1. 結帳時按客服指示提供可正常登入的愛奇藝帳號資訊\n2. 客服核對方案、時長與帳號地區後代為開通\n3. 開通完成後重新登入愛奇藝，於會員中心確認狀態\n4. 確認權限生效後交易完成",
       "notice": null,
       "image": "/assets/aqy.webp",
@@ -3396,7 +3396,7 @@ window.SITE = {
       "category_id": 7,
       "slug": "viu",
       "name": "Viu 升級會員",
-      "description": "Viu會員代訂閱服務，提供Lite 會員對應時長方案，開通後可解鎖平台對應的內容觀看或使用權限。\n下單前請確認提供的帳號可正常登入、地區支援該方案；訂閱一經開通不設退款。\n如開通進度有疑問，請保留訂單編號聯絡客服。",
+      "description": "Viu會員訂閱，提供Lite 會員對應時長方案，開通後可解鎖平台對應的內容觀看或使用權限。\n下單前請確認提供的帳號可正常登入、地區支援該方案；訂閱一經開通不設退款。\n如開通進度有疑問，請聯絡客服。",
       "guide": "1. 結帳時按客服指示提供可正常登入的Viu帳號資訊\n2. 客服核對方案、時長與帳號地區後代為開通\n3. 開通完成後重新登入Viu，於會員中心確認狀態\n4. 確認權限生效後交易完成",
       "notice": null,
       "image": "/assets/viu.webp",
@@ -3602,14 +3602,14 @@ window.SITE = {
       "category_id": 4,
       "slug": "crossfire-legends-sea",
       "name": "Crossfire: Legends",
-      "description": "Level Infinite《Crossfire: Legends》官方東南亞／國際客戶端 Crossfire Coin（CF幣）代儲，下單填寫遊戲帳號的 Player ID，付款後由客服代充到帳。\n請使用官網 playcfl.com 或官方 App Store／Google Play 下載的客戶端；僅適用此官方版本，不適用中國大陸《穿越火線-槍戰王者》（CFM），亦不可用於其他地區獨立客戶端。\n下單前請核對 Player ID，代儲完成後原則上不予退款。",
-      "guide": "1. 於遊戲內個人資料／角色資料查看並記下 Player ID，下單時完整填寫\n2. 選擇所需 Crossfire Coin（CF幣）面額，以港幣完成付款\n3. 客服核對帳號後代充，到帳後於遊戲內查看 CF幣餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
+      "description": "Level Infinite《Crossfire: Legends》官方東南亞／國際客戶端 Crossfire Coin（CF幣）儲值，下單填寫遊戲帳號的 Player ID，付款後由客服完成儲值到帳。\n請使用官網 playcfl.com 或官方 App Store／Google Play 下載的客戶端；僅適用此官方版本，不適用中國大陸《穿越火線-槍戰王者》（CFM），亦不可用於其他地區獨立客戶端。\n下單前請核對 Player ID，儲值完成後原則上不予退款。",
+      "guide": "1. 於遊戲內個人資料／角色資料查看並記下 Player ID，下單時完整填寫\n2. 選擇所需 Crossfire Coin（CF幣）面額，以港幣完成付款\n3. 客服核對帳號後完成儲值，到帳後於遊戲內查看 CF幣餘額\n4. 如逾時未到帳，請聯絡客服查詢",
       "notice": null,
       "image": "/assets/crossfire-legends-sea.webp",
       "type": "crossfire_legends",
       "sort_order": 61,
-      "seo_title": "Crossfire: Legends CF幣代儲 東南亞服｜官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "Crossfire: Legends（CF幣）東南亞／國際官方客戶端代儲，下單填 Player ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方 Level Infinite 客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
+      "seo_title": "Crossfire: Legends CF幣儲值 東南亞服｜官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "Crossfire: Legends（CF幣）東南亞／國際官方客戶端儲值，下單填 Player ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方 Level Infinite 客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
         {
           "denom": "60 CF幣",
@@ -3666,14 +3666,14 @@ window.SITE = {
       "category_id": 3,
       "slug": "girls-pact-connect",
       "name": "Girls Pact : Connect",
-      "description": "Girls Pact : Connect 遊戲代儲（Solaplay Games），下單填寫遊戲帳號 ID，付款後由客服代充到帳。\n僅適用官方客戶端，下單前請核對帳號與所選面額；代儲完成後原則上不予退款。",
-      "guide": "1. 於遊戲內個人資料頁查看並記下帳號 ID，下單時完整填寫\n2. 選擇所需 Dragon Coin 面額，以港幣完成付款\n3. 客服核對帳號後代充，到帳後於遊戲內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
+      "description": "Girls Pact : Connect 遊戲儲值（Solaplay Games），下單填寫遊戲帳號 ID，付款後由客服完成儲值到帳。\n僅適用官方客戶端，下單前請核對帳號與所選面額；儲值完成後原則上不予退款。",
+      "guide": "1. 於遊戲內個人資料頁查看並記下帳號 ID，下單時完整填寫\n2. 選擇所需 Dragon Coin 面額，以港幣完成付款\n3. 客服核對帳號後完成儲值，到帳後於遊戲內查看餘額\n4. 如逾時未到帳，請聯絡客服查詢",
       "notice": null,
       "image": "/assets/girls-pact-connect.webp",
       "type": "solaplay",
       "sort_order": 62,
-      "seo_title": "Girls Pact : Connect 代儲 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "Girls Pact : Connect（Solaplay Games）平台代儲，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
+      "seo_title": "Girls Pact : Connect 儲值 官方客戶端直充｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "Girls Pact : Connect（Solaplay Games）平台儲值，下單填帳號 ID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
         {
           "denom": "525 Dragon Coin",
@@ -3730,14 +3730,14 @@ window.SITE = {
       "category_id": 4,
       "slug": "where-winds-meet",
       "name": "燕雲十六聲",
-      "description": "燕雲十六聲（Where Winds Meet）為網易旗下 Everstone 開發的開放世界武俠手遊，本站提供長鳴珠以及月卡、戰令、禮包代儲值服務。\n無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由客服代為儲值對應的 HKD 檔位。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號；如對訂單或到帳狀況有疑問，請保留訂單編號聯絡客服處理。",
+      "description": "燕雲十六聲（Where Winds Meet）為網易旗下 Everstone 開發的開放世界武俠手遊，本站提供長鳴珠以及月卡、戰令、禮包儲值服務。\n無需提供帳號密碼，僅需提供遊戲內 UID 與角色資訊，由 UidUid 完成儲值對應的 HKD 檔位。\n下單前請核對遊戲 UID、角色名稱與所屬伺服器區服，避免錯誤充值到其他帳號；如對訂單或到帳狀況有疑問，請聯絡客服處理。",
       "guide": "1. 於遊戲內查詢並確認您的角色 UID、角色名稱與所屬伺服器\n2. 結帳時於備註填寫正確的 UID、角色名稱與伺服器資訊\n3. 客服核對資訊無誤後，代為儲值對應的長鳴珠或禮包\n4. 儲值完成後請於遊戲內郵件或餘額頁面查收，交易即完成",
       "notice": null,
       "image": "/assets/where-winds-meet.webp",
       "type": "everstone",
       "sort_order": 63,
-      "seo_title": "燕雲十六聲 長鳴珠代儲｜網易 Everstone｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "燕雲十六聲（Where Winds Meet）長鳴珠、月卡、戰令與禮包代儲，下單填 UID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
+      "seo_title": "燕雲十六聲 長鳴珠儲值｜網易 Everstone｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "燕雲十六聲（Where Winds Meet）長鳴珠、月卡、戰令與禮包儲值，下單填 UID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；僅限官方客戶端，下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
         {
           "denom": "月度禮金",
@@ -3866,7 +3866,7 @@ window.SITE = {
       "name": "Dark Deity（steam）",
       "description": "黑暗神祇\n購買黑暗神靈。安全結帳!\n在這款戰術角色扮演遊戲中，帶領一群懷抱夢想的英雄穿越飽受戰火蹂躪的奇幻世界。\n在充滿挑戰的回合製戰鬥中指揮你的部隊，透過深度職業自訂塑造角色成長，並影響這個破碎世界的命運。\n",
       "guide": "取得codekey！\n在 Steam 上兌換您的代碼，盡情享受您的新遊戲！",
-      "notice": "本商品為虛擬數位商品，一經交付不設退款及更換。\n購買前請確認帳號、地區與平台是否正確。\n發卡後請盡快領取並核對卡密或儲值資訊。\n如遇訂單異常，請保留訂單編號並聯絡客服處理。\n因個人填寫錯誤導致無法使用，本平台不負擔責任。",
+      "notice": "本商品為虛擬數位商品，一經交付不設退款及更換。\n購買前請確認帳號、地區與平台是否正確。\n發卡後請盡快領取並核對卡密或儲值資訊。\n因個人填寫錯誤導致無法使用，本平台不負擔責任。",
       "image": "/storage/products/01M9MPC3GFF5RE7KVKPFVHGXNY.png",
       "type": "steam",
       "sort_order": 65,
@@ -3886,14 +3886,14 @@ window.SITE = {
       "category_id": 3,
       "slug": "bigo-live",
       "name": "Bigo Live",
-      "description": "Bigo Live 平台代儲值（Bigo Technology Pte. Ltd.），無需提供帳號密碼，僅需提供 Bigo 帳號 UID，由客服代為儲值對應鑽石。\n下單前請核對帳號 UID 與所選面額；代儲完成後原則上不予退款。",
-      "guide": "1. 於 Bigo Live 個人資料頁查看並記下帳號 UID，下單時完整填寫\n2. 選擇所需鑽石面額，以港幣完成付款\n3. 客服核對帳號後代充鑽石，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請憑訂單號聯絡客服查詢",
+      "description": "Bigo Live 平台儲值（Bigo Technology Pte. Ltd.），無需提供帳號密碼，僅需提供 Bigo 帳號 UID，由 UidUid 完成儲值對應鑽石。\n下單前請核對帳號 UID 與所選面額；儲值完成後原則上不予退款。",
+      "guide": "1. 於 Bigo Live 個人資料頁查看並記下帳號 UID，下單時完整填寫\n2. 選擇所需鑽石面額，以港幣完成付款\n3. 客服核對帳號後完成鑽石儲值，到帳後於 App 內查看餘額\n4. 如逾時未到帳，請聯絡客服查詢",
       "notice": null,
       "image": "/assets/bigo-live.webp",
       "type": "bigo",
       "sort_order": 66,
-      "seo_title": "Bigo Live 鑽石代儲 官方直充｜FPS・Alipay・WeChat(微信)支付",
-      "seo_description": "Bigo Live（Bigo Technology Pte. Ltd.）平台鑽石代儲，下單填寫帳號 UID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
+      "seo_title": "Bigo Live 鑽石儲值 官方直充｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "Bigo Live（Bigo Technology Pte. Ltd.）平台鑽石儲值，下單填寫帳號 UID 即可直充到帳，手續簡單、快速到帳。本平台支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付；下單前請核對帳號與面額，如有疑問歡迎聯絡客服查詢。",
       "plans": [
         {
           "denom": "500 鑽石",
@@ -3969,576 +3969,576 @@ window.SITE = {
         }
       ]
     },
-  {
-    "id": 82,
-    "category_id": 4,
-    "slug": "last-war-survival",
-    "name": "Last War: Survival",
-    "description": "Last War: Survival（最後的戰爭）香港遊戲儲值。此商品需登入儲值：需在手機上登入遊戲後，於遊戲內儲值。\n購買前請確認面額與適用地區。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
-    "guide": "1. 此商品需登入儲值：需在手機上登入遊戲後，於遊戲內儲值\n2. 在本頁選擇面額和數量，按「加入購物車」\n3. 適用地區：香港",
-    "notice": null,
-    "image": "/assets/last-war-survival.webp",
-    "type": "lastwar",
-    "sort_order": 67,
-    "seo_title": "購買 Last War: Survival 遊戲儲值 - 香港｜儲值 8 至 780 HKD（HK$8–560）｜需登入儲值｜FPS・Alipay・WeChat(微信)支付",
-    "seo_description": "購買 Last War: Survival（最後的戰爭）香港遊戲儲值，面額由儲值8HKD商品至儲值780HKD商品，共 10 種，價格 HK$8 至 HK$560。此商品需登入儲值：需在手機上登入遊戲後，於遊戲內儲值。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
-    "plans": [
-      {
-        "denom": "儲值8HKD商品",
-        "price": "8.00",
-        "old_price": null,
-        "sort_order": 0
-      },
-      {
-        "denom": "儲值16HKD商品",
-        "price": "14.00",
-        "old_price": null,
-        "sort_order": 1
-      },
-      {
-        "denom": "儲值24HKD商品",
-        "price": "21.00",
-        "old_price": null,
-        "sort_order": 2
-      },
-      {
-        "denom": "儲值31HKD商品",
-        "price": "24.00",
-        "old_price": null,
-        "sort_order": 3
-      },
-      {
-        "denom": "儲值39HKD商品",
-        "price": "30.00",
-        "old_price": null,
-        "sort_order": 4
-      },
-      {
-        "denom": "儲值78HKD商品",
-        "price": "60.00",
-        "old_price": null,
-        "sort_order": 5
-      },
-      {
-        "denom": "儲值153HKD商品",
-        "price": "120.00",
-        "old_price": null,
-        "sort_order": 6
-      },
-      {
-        "denom": "儲值200HKD商品",
-        "price": "147.00",
-        "old_price": null,
-        "sort_order": 7
-      },
-      {
-        "denom": "儲值390HKD商品",
-        "price": "280.00",
-        "old_price": null,
-        "sort_order": 8
-      },
-      {
-        "denom": "儲值780HKD商品",
-        "price": "560.00",
-        "old_price": null,
-        "sort_order": 9
-      }
-    ]
-  },
-  {
-    "id": 83,
-    "category_id": 4,
-    "slug": "sword-of-justice",
-    "name": "逆水寒",
-    "description": "逆水寒（Sword of Justice）遊戲儲值。逆水寒使用 UID 即可儲值。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
-    "guide": "1. 逆水寒使用 UID 即可儲值\n2. 在本頁選擇面額和數量，按「加入購物車」\n3. 按購物車流程完成購買",
-    "notice": null,
-    "image": "/assets/sword-of-justice.webp",
-    "type": "sword_of_justice",
-    "sort_order": 68,
-    "seo_title": "購買逆水寒遊戲儲值｜儲值 10 至 32,900 TWD 共 20 種面額（HK$3–6,975）｜使用 UID 即可儲值｜FPS・Alipay・WeChat(微信)支付",
-    "seo_description": "購買逆水寒（Sword of Justice）遊戲儲值，面額由儲值10TWD商品至儲值32900TWD商品，共 20 種，價格 HK$3 至 HK$6,975。使用 UID 即可儲值。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
-    "plans": [
-      {
-        "denom": "儲值10TWD商品",
-        "price": "3.00",
-        "old_price": null,
-        "sort_order": 0
-      },
-      {
-        "denom": "儲值33TWD商品",
-        "price": "7.00",
-        "old_price": null,
-        "sort_order": 1
-      },
-      {
-        "denom": "儲值59TWD商品",
-        "price": "13.00",
-        "old_price": null,
-        "sort_order": 2
-      },
-      {
-        "denom": "儲值119TWD商品",
-        "price": "26.00",
-        "old_price": null,
-        "sort_order": 3
-      },
-      {
-        "denom": "儲值170TWD商品",
-        "price": "37.00",
-        "old_price": null,
-        "sort_order": 4
-      },
-      {
-        "denom": "儲值230TWD商品",
-        "price": "49.00",
-        "old_price": null,
-        "sort_order": 5
-      },
-      {
-        "denom": "儲值330TWD商品",
-        "price": "70.00",
-        "old_price": null,
-        "sort_order": 6
-      },
-      {
-        "denom": "儲值340TWD商品",
-        "price": "73.00",
-        "old_price": null,
-        "sort_order": 7
-      },
-      {
-        "denom": "儲值490TWD商品",
-        "price": "104.00",
-        "old_price": null,
-        "sort_order": 8
-      },
-      {
-        "denom": "儲值510TWD商品",
-        "price": "109.00",
-        "old_price": null,
-        "sort_order": 9
-      },
-      {
-        "denom": "儲值590TWD商品",
-        "price": "126.00",
-        "old_price": null,
-        "sort_order": 10
-      },
-      {
-        "denom": "儲值790TWD商品",
-        "price": "168.00",
-        "old_price": null,
-        "sort_order": 11
-      },
-      {
-        "denom": "儲值990TWD商品",
-        "price": "210.00",
-        "old_price": null,
-        "sort_order": 12
-      },
-      {
-        "denom": "儲值1630TWD商品",
-        "price": "346.00",
-        "old_price": null,
-        "sort_order": 13
-      },
-      {
-        "denom": "儲值3290TWD商品",
-        "price": "698.00",
-        "old_price": null,
-        "sort_order": 14
-      },
-      {
-        "denom": "儲值5000TWD商品",
-        "price": "1060.00",
-        "old_price": null,
-        "sort_order": 15
-      },
-      {
-        "denom": "儲值7000TWD商品",
-        "price": "1484.00",
-        "old_price": null,
-        "sort_order": 16
-      },
-      {
-        "denom": "儲值10000TWD商品",
-        "price": "2120.00",
-        "old_price": null,
-        "sort_order": 17
-      },
-      {
-        "denom": "儲值16450TWD商品",
-        "price": "3488.00",
-        "old_price": null,
-        "sort_order": 18
-      },
-      {
-        "denom": "儲值32900TWD商品",
-        "price": "6975.00",
-        "old_price": null,
-        "sort_order": 19
-      }
-    ]
-  },
-  {
-    "id": 84,
-    "category_id": 4,
-    "slug": "petit-planet",
-    "name": "星布谷地",
-    "description": "星布谷地（Petit Planet）遊戲儲值。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
-    "guide": "1. 在本頁選擇面額和數量，按「加入購物車」\n2. 按購物車流程完成購買",
-    "notice": null,
-    "image": "/assets/petit-planet.webp",
-    "type": "petit_planet",
-    "sort_order": 69,
-    "seo_title": "購買星布谷地遊戲儲值｜星果、種星月卡等 12 種面額（HK$8–620）｜FPS・Alipay・WeChat(微信)支付",
-    "seo_description": "購買星布谷地（Petit Planet）遊戲儲值，包括 60 至 6,480 顆星果(首儲雙倍)、種星月卡及儲值 48 至 203 HKD 商品，共 12 種面額，價格 HK$8 至 HK$620。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
-    "plans": [
-      {
-        "denom": "60顆星果(首儲雙倍)",
-        "price": "8.00",
-        "old_price": null,
-        "sort_order": 0
-      },
-      {
-        "denom": "300顆星果(首儲雙倍)",
-        "price": "36.00",
-        "old_price": null,
-        "sort_order": 1
-      },
-      {
-        "denom": "980顆星果(首儲雙倍)",
-        "price": "98.00",
-        "old_price": null,
-        "sort_order": 2
-      },
-      {
-        "denom": "1980顆星果(首儲雙倍)",
-        "price": "195.00",
-        "old_price": null,
-        "sort_order": 3
-      },
-      {
-        "denom": "3280顆星果(首儲雙倍)",
-        "price": "325.00",
-        "old_price": null,
-        "sort_order": 4
-      },
-      {
-        "denom": "6480顆星果(首儲雙倍)",
-        "price": "620.00",
-        "old_price": null,
-        "sort_order": 5
-      },
-      {
-        "denom": "種星月卡",
-        "price": "22.00",
-        "old_price": null,
-        "sort_order": 6
-      },
-      {
-        "denom": "儲值48HKD商品",
-        "price": "44.00",
-        "old_price": null,
-        "sort_order": 7
-      },
-      {
-        "denom": "儲值78HKD商品",
-        "price": "72.00",
-        "old_price": null,
-        "sort_order": 8
-      },
-      {
-        "denom": "儲值118HKD商品",
-        "price": "108.00",
-        "old_price": null,
-        "sort_order": 9
-      },
-      {
-        "denom": "儲值123HKD商品",
-        "price": "116.00",
-        "old_price": null,
-        "sort_order": 10
-      },
-      {
-        "denom": "儲值203HKD商品",
-        "price": "180.00",
-        "old_price": null,
-        "sort_order": 11
-      }
-    ]
-  },
-  {
-    "id": 85,
-    "category_id": 4,
-    "slug": "sangokushi-senkiban",
-    "name": "三國志戰棋版",
-    "description": "三國志戰棋版遊戲儲值。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
-    "guide": "1. 在本頁選擇面額和數量，按「加入購物車」\n2. 按購物車流程完成購買",
-    "notice": null,
-    "image": "/assets/sangokushi-senkiban.webp",
-    "type": "sangokushi_senkiban",
-    "sort_order": 70,
-    "seo_title": "購買三國志戰棋版遊戲儲值｜月卡、玉壁等 16 種面額（HK$8–710）｜FPS・Alipay・WeChat(微信)支付",
-    "seo_description": "購買三國志戰棋版遊戲儲值，包括常規月卡、進階月卡、60 至 7,000 玉壁(首儲雙倍)及儲值 8 至 788 HKD 商品，共 16 種面額，價格 HK$8 至 HK$710。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
-    "plans": [
-      {
-        "denom": "常規月卡",
-        "price": "36.00",
-        "old_price": null,
-        "sort_order": 0
-      },
-      {
-        "denom": "進階月卡",
-        "price": "71.00",
-        "old_price": null,
-        "sort_order": 1
-      },
-      {
-        "denom": "60玉壁(首儲雙倍)",
-        "price": "8.00",
-        "old_price": null,
-        "sort_order": 2
-      },
-      {
-        "denom": "300玉壁(首儲雙倍)",
-        "price": "36.00",
-        "old_price": null,
-        "sort_order": 3
-      },
-      {
-        "denom": "1000玉壁(首儲雙倍)",
-        "price": "107.00",
-        "old_price": null,
-        "sort_order": 4
-      },
-      {
-        "denom": "2000玉壁(首儲雙倍)",
-        "price": "215.00",
-        "old_price": null,
-        "sort_order": 5
-      },
-      {
-        "denom": "3500玉壁(首儲雙倍)",
-        "price": "359.00",
-        "old_price": null,
-        "sort_order": 6
-      },
-      {
-        "denom": "7000玉壁(首儲雙倍)",
-        "price": "710.00",
-        "old_price": null,
-        "sort_order": 7
-      },
-      {
-        "denom": "儲值8HKD商品",
-        "price": "8.00",
-        "old_price": null,
-        "sort_order": 8
-      },
-      {
-        "denom": "儲值38HKD商品",
-        "price": "36.00",
-        "old_price": null,
-        "sort_order": 9
-      },
-      {
-        "denom": "儲值78HKD商品",
-        "price": "71.00",
-        "old_price": null,
-        "sort_order": 10
-      },
-      {
-        "denom": "儲值118HKD商品",
-        "price": "107.00",
-        "old_price": null,
-        "sort_order": 11
-      },
-      {
-        "denom": "儲值158HKD商品",
-        "price": "143.00",
-        "old_price": null,
-        "sort_order": 12
-      },
-      {
-        "denom": "儲值238HKD商品",
-        "price": "215.00",
-        "old_price": null,
-        "sort_order": 13
-      },
-      {
-        "denom": "儲值398HKD商品",
-        "price": "359.00",
-        "old_price": null,
-        "sort_order": 14
-      },
-      {
-        "denom": "儲值788HKD商品",
-        "price": "710.00",
-        "old_price": null,
-        "sort_order": 15
-      }
-    ]
-  },
-  {
-    "id": 86,
-    "category_id": 4,
-    "slug": "sd-gundam-g-generation-eternal",
-    "name": "SD鋼彈 G世代 永恆",
-    "description": "SD鋼彈 G世代 永恆遊戲儲值。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
-    "guide": "1. 在本頁選擇面額和數量，按「加入購物車」\n2. 按購物車流程完成購買",
-    "notice": null,
-    "image": "/assets/sd-gundam-g-generation-eternal.webp",
-    "type": "sd_gundam_g_generation_eternal",
-    "sort_order": 71,
-    "seo_title": "購買SD鋼彈 G世代 永恆遊戲儲值｜禮包、鑽石等 12 種面額（HK$7–440）｜FPS・Alipay・WeChat(微信)支付",
-    "seo_description": "購買SD鋼彈 G世代 永恆遊戲儲值，包括 8 至 488 HKD 禮包、1,430 至 10,000 鑽石及 MyCard WebStore限定商品，共 12 種面額，價格 HK$7 至 HK$440。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
-    "plans": [
-      {
-        "denom": "8HKD禮包",
-        "price": "7.00",
-        "old_price": null,
-        "sort_order": 0
-      },
-      {
-        "denom": "23HKD禮包",
-        "price": "21.00",
-        "old_price": null,
-        "sort_order": 1
-      },
-      {
-        "denom": "48HKD禮包",
-        "price": "42.00",
-        "old_price": null,
-        "sort_order": 2
-      },
-      {
-        "denom": "68HKD禮包",
-        "price": "63.00",
-        "old_price": null,
-        "sort_order": 3
-      },
-      {
-        "denom": "148HKD禮包",
-        "price": "125.00",
-        "old_price": null,
-        "sort_order": 4
-      },
-      {
-        "denom": "248HKD禮包",
-        "price": "210.00",
-        "old_price": null,
-        "sort_order": 5
-      },
-      {
-        "denom": "488HKD禮包",
-        "price": "440.00",
-        "old_price": null,
-        "sort_order": 6
-      },
-      {
-        "denom": "1430鑽石",
-        "price": "63.00",
-        "old_price": null,
-        "sort_order": 7
-      },
-      {
-        "denom": "3000鑽石",
-        "price": "125.00",
-        "old_price": null,
-        "sort_order": 8
-      },
-      {
-        "denom": "5000鑽石",
-        "price": "215.00",
-        "old_price": null,
-        "sort_order": 9
-      },
-      {
-        "denom": "10000鑽石",
-        "price": "420.00",
-        "old_price": null,
-        "sort_order": 10
-      },
-      {
-        "denom": "MyCard WebStore限定商品",
-        "price": "23.00",
-        "old_price": null,
-        "sort_order": 11
-      }
-    ]
-  },
-  {
-    "id": 87,
-    "category_id": 4,
-    "slug": "kaixin-dou-yifan",
-    "name": "開心鬥一番",
-    "description": "開心鬥一番遊戲儲值。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
-    "guide": "1. 在本頁選擇面額和數量，按「加入購物車」\n2. 按購物車流程完成購買",
-    "notice": null,
-    "image": "/assets/kaixin-dou-yifan.webp",
-    "type": "kaixin_dou_yifan",
-    "sort_order": 72,
-    "seo_title": "購買開心鬥一番遊戲儲值｜港澳服儲值 9 種面額（HK$15–1,456）｜FPS・Alipay・WeChat(微信)支付",
-    "seo_description": "購買開心鬥一番遊戲儲值，港澳服儲值1.99商品 至 港澳服儲值199.99商品，共 9 種面額，價格 HK$15 至 HK$1,456。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
-    "plans": [
-      {
-        "denom": "港澳服儲值1.99商品",
-        "price": "15.00",
-        "old_price": null,
-        "sort_order": 0
-      },
-      {
-        "denom": "港澳服儲值4.99商品",
-        "price": "36.00",
-        "old_price": null,
-        "sort_order": 1
-      },
-      {
-        "denom": "港澳服儲值9.99商品",
-        "price": "72.00",
-        "old_price": null,
-        "sort_order": 2
-      },
-      {
-        "denom": "港澳服儲值12.99商品",
-        "price": "94.00",
-        "old_price": null,
-        "sort_order": 3
-      },
-      {
-        "denom": "港澳服儲值19.99商品",
-        "price": "144.00",
-        "old_price": null,
-        "sort_order": 4
-      },
-      {
-        "denom": "港澳服儲值29.99商品",
-        "price": "216.00",
-        "old_price": null,
-        "sort_order": 5
-      },
-      {
-        "denom": "港澳服儲值49.99商品",
-        "price": "355.00",
-        "old_price": null,
-        "sort_order": 6
-      },
-      {
-        "denom": "港澳服儲值99.99商品",
-        "price": "710.00",
-        "old_price": null,
-        "sort_order": 7
-      },
-      {
-        "denom": "港澳服儲值199.99商品",
-        "price": "1456.00",
-        "old_price": null,
-        "sort_order": 8
-      }
-    ]
-  }
+    {
+      "id": 82,
+      "category_id": 4,
+      "slug": "last-war-survival",
+      "name": "Last War: Survival",
+      "description": "Last War: Survival（最後的戰爭）香港遊戲儲值。此商品需登入儲值：需在手機上登入遊戲後，於遊戲內儲值。\n購買前請確認面額與適用地區。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
+      "guide": "1. 此商品需登入儲值：需在手機上登入遊戲後，於遊戲內儲值\n2. 在本頁選擇面額和數量，按「加入購物車」\n3. 適用地區：香港",
+      "notice": null,
+      "image": "/assets/last-war-survival.webp",
+      "type": "lastwar",
+      "sort_order": 67,
+      "seo_title": "購買 Last War: Survival 遊戲儲值 - 香港｜儲值 8 至 780 HKD（HK$8–560）｜需登入儲值｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "購買 Last War: Survival（最後的戰爭）香港遊戲儲值，面額由儲值8HKD商品至儲值780HKD商品，共 10 種，價格 HK$8 至 HK$560。此商品需登入儲值：需在手機上登入遊戲後，於遊戲內儲值。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
+      "plans": [
+        {
+          "denom": "儲值8HKD商品",
+          "price": "8.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "儲值16HKD商品",
+          "price": "14.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "儲值24HKD商品",
+          "price": "21.00",
+          "old_price": null,
+          "sort_order": 2
+        },
+        {
+          "denom": "儲值31HKD商品",
+          "price": "24.00",
+          "old_price": null,
+          "sort_order": 3
+        },
+        {
+          "denom": "儲值39HKD商品",
+          "price": "30.00",
+          "old_price": null,
+          "sort_order": 4
+        },
+        {
+          "denom": "儲值78HKD商品",
+          "price": "60.00",
+          "old_price": null,
+          "sort_order": 5
+        },
+        {
+          "denom": "儲值153HKD商品",
+          "price": "120.00",
+          "old_price": null,
+          "sort_order": 6
+        },
+        {
+          "denom": "儲值200HKD商品",
+          "price": "147.00",
+          "old_price": null,
+          "sort_order": 7
+        },
+        {
+          "denom": "儲值390HKD商品",
+          "price": "280.00",
+          "old_price": null,
+          "sort_order": 8
+        },
+        {
+          "denom": "儲值780HKD商品",
+          "price": "560.00",
+          "old_price": null,
+          "sort_order": 9
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "category_id": 4,
+      "slug": "sword-of-justice",
+      "name": "逆水寒",
+      "description": "逆水寒（Sword of Justice）遊戲儲值。逆水寒使用 UID 即可儲值。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
+      "guide": "1. 逆水寒使用 UID 即可儲值\n2. 在本頁選擇面額和數量，按「加入購物車」\n3. 按購物車流程完成購買",
+      "notice": null,
+      "image": "/assets/sword-of-justice.webp",
+      "type": "sword_of_justice",
+      "sort_order": 68,
+      "seo_title": "購買逆水寒遊戲儲值｜儲值 10 至 32,900 TWD 共 20 種面額（HK$3–6,975）｜使用 UID 即可儲值｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "購買逆水寒（Sword of Justice）遊戲儲值，面額由儲值10TWD商品至儲值32900TWD商品，共 20 種，價格 HK$3 至 HK$6,975。使用 UID 即可儲值。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
+      "plans": [
+        {
+          "denom": "儲值10TWD商品",
+          "price": "3.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "儲值33TWD商品",
+          "price": "7.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "儲值59TWD商品",
+          "price": "13.00",
+          "old_price": null,
+          "sort_order": 2
+        },
+        {
+          "denom": "儲值119TWD商品",
+          "price": "26.00",
+          "old_price": null,
+          "sort_order": 3
+        },
+        {
+          "denom": "儲值170TWD商品",
+          "price": "37.00",
+          "old_price": null,
+          "sort_order": 4
+        },
+        {
+          "denom": "儲值230TWD商品",
+          "price": "49.00",
+          "old_price": null,
+          "sort_order": 5
+        },
+        {
+          "denom": "儲值330TWD商品",
+          "price": "70.00",
+          "old_price": null,
+          "sort_order": 6
+        },
+        {
+          "denom": "儲值340TWD商品",
+          "price": "73.00",
+          "old_price": null,
+          "sort_order": 7
+        },
+        {
+          "denom": "儲值490TWD商品",
+          "price": "104.00",
+          "old_price": null,
+          "sort_order": 8
+        },
+        {
+          "denom": "儲值510TWD商品",
+          "price": "109.00",
+          "old_price": null,
+          "sort_order": 9
+        },
+        {
+          "denom": "儲值590TWD商品",
+          "price": "126.00",
+          "old_price": null,
+          "sort_order": 10
+        },
+        {
+          "denom": "儲值790TWD商品",
+          "price": "168.00",
+          "old_price": null,
+          "sort_order": 11
+        },
+        {
+          "denom": "儲值990TWD商品",
+          "price": "210.00",
+          "old_price": null,
+          "sort_order": 12
+        },
+        {
+          "denom": "儲值1630TWD商品",
+          "price": "346.00",
+          "old_price": null,
+          "sort_order": 13
+        },
+        {
+          "denom": "儲值3290TWD商品",
+          "price": "698.00",
+          "old_price": null,
+          "sort_order": 14
+        },
+        {
+          "denom": "儲值5000TWD商品",
+          "price": "1060.00",
+          "old_price": null,
+          "sort_order": 15
+        },
+        {
+          "denom": "儲值7000TWD商品",
+          "price": "1484.00",
+          "old_price": null,
+          "sort_order": 16
+        },
+        {
+          "denom": "儲值10000TWD商品",
+          "price": "2120.00",
+          "old_price": null,
+          "sort_order": 17
+        },
+        {
+          "denom": "儲值16450TWD商品",
+          "price": "3488.00",
+          "old_price": null,
+          "sort_order": 18
+        },
+        {
+          "denom": "儲值32900TWD商品",
+          "price": "6975.00",
+          "old_price": null,
+          "sort_order": 19
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "category_id": 4,
+      "slug": "petit-planet",
+      "name": "星布谷地",
+      "description": "星布谷地（Petit Planet）遊戲儲值。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
+      "guide": "1. 在本頁選擇面額和數量，按「加入購物車」\n2. 按購物車流程完成購買",
+      "notice": null,
+      "image": "/assets/petit-planet.webp",
+      "type": "petit_planet",
+      "sort_order": 69,
+      "seo_title": "購買星布谷地遊戲儲值｜星果、種星月卡等 12 種面額（HK$8–620）｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "購買星布谷地（Petit Planet）遊戲儲值，包括 60 至 6,480 顆星果(首儲雙倍)、種星月卡及儲值 48 至 203 HKD 商品，共 12 種面額，價格 HK$8 至 HK$620。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
+      "plans": [
+        {
+          "denom": "60顆星果(首儲雙倍)",
+          "price": "8.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "300顆星果(首儲雙倍)",
+          "price": "36.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "980顆星果(首儲雙倍)",
+          "price": "98.00",
+          "old_price": null,
+          "sort_order": 2
+        },
+        {
+          "denom": "1980顆星果(首儲雙倍)",
+          "price": "195.00",
+          "old_price": null,
+          "sort_order": 3
+        },
+        {
+          "denom": "3280顆星果(首儲雙倍)",
+          "price": "325.00",
+          "old_price": null,
+          "sort_order": 4
+        },
+        {
+          "denom": "6480顆星果(首儲雙倍)",
+          "price": "620.00",
+          "old_price": null,
+          "sort_order": 5
+        },
+        {
+          "denom": "種星月卡",
+          "price": "22.00",
+          "old_price": null,
+          "sort_order": 6
+        },
+        {
+          "denom": "儲值48HKD商品",
+          "price": "44.00",
+          "old_price": null,
+          "sort_order": 7
+        },
+        {
+          "denom": "儲值78HKD商品",
+          "price": "72.00",
+          "old_price": null,
+          "sort_order": 8
+        },
+        {
+          "denom": "儲值118HKD商品",
+          "price": "108.00",
+          "old_price": null,
+          "sort_order": 9
+        },
+        {
+          "denom": "儲值123HKD商品",
+          "price": "116.00",
+          "old_price": null,
+          "sort_order": 10
+        },
+        {
+          "denom": "儲值203HKD商品",
+          "price": "180.00",
+          "old_price": null,
+          "sort_order": 11
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "category_id": 4,
+      "slug": "sangokushi-senkiban",
+      "name": "三國志戰棋版",
+      "description": "三國志戰棋版遊戲儲值。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
+      "guide": "1. 在本頁選擇面額和數量，按「加入購物車」\n2. 按購物車流程完成購買",
+      "notice": null,
+      "image": "/assets/sangokushi-senkiban.webp",
+      "type": "sangokushi_senkiban",
+      "sort_order": 70,
+      "seo_title": "購買三國志戰棋版遊戲儲值｜月卡、玉壁等 16 種面額（HK$8–710）｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "購買三國志戰棋版遊戲儲值，包括常規月卡、進階月卡、60 至 7,000 玉壁(首儲雙倍)及儲值 8 至 788 HKD 商品，共 16 種面額，價格 HK$8 至 HK$710。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
+      "plans": [
+        {
+          "denom": "常規月卡",
+          "price": "36.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "進階月卡",
+          "price": "71.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "60玉壁(首儲雙倍)",
+          "price": "8.00",
+          "old_price": null,
+          "sort_order": 2
+        },
+        {
+          "denom": "300玉壁(首儲雙倍)",
+          "price": "36.00",
+          "old_price": null,
+          "sort_order": 3
+        },
+        {
+          "denom": "1000玉壁(首儲雙倍)",
+          "price": "107.00",
+          "old_price": null,
+          "sort_order": 4
+        },
+        {
+          "denom": "2000玉壁(首儲雙倍)",
+          "price": "215.00",
+          "old_price": null,
+          "sort_order": 5
+        },
+        {
+          "denom": "3500玉壁(首儲雙倍)",
+          "price": "359.00",
+          "old_price": null,
+          "sort_order": 6
+        },
+        {
+          "denom": "7000玉壁(首儲雙倍)",
+          "price": "710.00",
+          "old_price": null,
+          "sort_order": 7
+        },
+        {
+          "denom": "儲值8HKD商品",
+          "price": "8.00",
+          "old_price": null,
+          "sort_order": 8
+        },
+        {
+          "denom": "儲值38HKD商品",
+          "price": "36.00",
+          "old_price": null,
+          "sort_order": 9
+        },
+        {
+          "denom": "儲值78HKD商品",
+          "price": "71.00",
+          "old_price": null,
+          "sort_order": 10
+        },
+        {
+          "denom": "儲值118HKD商品",
+          "price": "107.00",
+          "old_price": null,
+          "sort_order": 11
+        },
+        {
+          "denom": "儲值158HKD商品",
+          "price": "143.00",
+          "old_price": null,
+          "sort_order": 12
+        },
+        {
+          "denom": "儲值238HKD商品",
+          "price": "215.00",
+          "old_price": null,
+          "sort_order": 13
+        },
+        {
+          "denom": "儲值398HKD商品",
+          "price": "359.00",
+          "old_price": null,
+          "sort_order": 14
+        },
+        {
+          "denom": "儲值788HKD商品",
+          "price": "710.00",
+          "old_price": null,
+          "sort_order": 15
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "category_id": 4,
+      "slug": "sd-gundam-g-generation-eternal",
+      "name": "SD鋼彈 G世代 永恆",
+      "description": "SD鋼彈 G世代 永恆遊戲儲值。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
+      "guide": "1. 在本頁選擇面額和數量，按「加入購物車」\n2. 按購物車流程完成購買",
+      "notice": null,
+      "image": "/assets/sd-gundam-g-generation-eternal.webp",
+      "type": "sd_gundam_g_generation_eternal",
+      "sort_order": 71,
+      "seo_title": "購買SD鋼彈 G世代 永恆遊戲儲值｜禮包、鑽石等 12 種面額（HK$7–440）｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "購買SD鋼彈 G世代 永恆遊戲儲值，包括 8 至 488 HKD 禮包、1,430 至 10,000 鑽石及 MyCard WebStore限定商品，共 12 種面額，價格 HK$7 至 HK$440。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
+      "plans": [
+        {
+          "denom": "8HKD禮包",
+          "price": "7.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "23HKD禮包",
+          "price": "21.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "48HKD禮包",
+          "price": "42.00",
+          "old_price": null,
+          "sort_order": 2
+        },
+        {
+          "denom": "68HKD禮包",
+          "price": "63.00",
+          "old_price": null,
+          "sort_order": 3
+        },
+        {
+          "denom": "148HKD禮包",
+          "price": "125.00",
+          "old_price": null,
+          "sort_order": 4
+        },
+        {
+          "denom": "248HKD禮包",
+          "price": "210.00",
+          "old_price": null,
+          "sort_order": 5
+        },
+        {
+          "denom": "488HKD禮包",
+          "price": "440.00",
+          "old_price": null,
+          "sort_order": 6
+        },
+        {
+          "denom": "1430鑽石",
+          "price": "63.00",
+          "old_price": null,
+          "sort_order": 7
+        },
+        {
+          "denom": "3000鑽石",
+          "price": "125.00",
+          "old_price": null,
+          "sort_order": 8
+        },
+        {
+          "denom": "5000鑽石",
+          "price": "215.00",
+          "old_price": null,
+          "sort_order": 9
+        },
+        {
+          "denom": "10000鑽石",
+          "price": "420.00",
+          "old_price": null,
+          "sort_order": 10
+        },
+        {
+          "denom": "MyCard WebStore限定商品",
+          "price": "23.00",
+          "old_price": null,
+          "sort_order": 11
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "category_id": 4,
+      "slug": "kaixin-dou-yifan",
+      "name": "開心鬥一番",
+      "description": "開心鬥一番遊戲儲值。\n購買前請確認所選面額。\n本商品為虛擬數位商品，一經交付不設退款及更換。",
+      "guide": "1. 在本頁選擇面額和數量，按「加入購物車」\n2. 按購物車流程完成購買",
+      "notice": null,
+      "image": "/assets/kaixin-dou-yifan.webp",
+      "type": "kaixin_dou_yifan",
+      "sort_order": 72,
+      "seo_title": "購買開心鬥一番遊戲儲值｜港澳服儲值 9 種面額（HK$15–1,456）｜FPS・Alipay・WeChat(微信)支付",
+      "seo_description": "購買開心鬥一番遊戲儲值，港澳服儲值1.99商品 至 港澳服儲值199.99商品，共 9 種面額，價格 HK$15 至 HK$1,456。支援 FPS 轉數快、Alipay 支付寶及 WeChat(微信)支付。",
+      "plans": [
+        {
+          "denom": "港澳服儲值1.99商品",
+          "price": "15.00",
+          "old_price": null,
+          "sort_order": 0
+        },
+        {
+          "denom": "港澳服儲值4.99商品",
+          "price": "36.00",
+          "old_price": null,
+          "sort_order": 1
+        },
+        {
+          "denom": "港澳服儲值9.99商品",
+          "price": "72.00",
+          "old_price": null,
+          "sort_order": 2
+        },
+        {
+          "denom": "港澳服儲值12.99商品",
+          "price": "94.00",
+          "old_price": null,
+          "sort_order": 3
+        },
+        {
+          "denom": "港澳服儲值19.99商品",
+          "price": "144.00",
+          "old_price": null,
+          "sort_order": 4
+        },
+        {
+          "denom": "港澳服儲值29.99商品",
+          "price": "216.00",
+          "old_price": null,
+          "sort_order": 5
+        },
+        {
+          "denom": "港澳服儲值49.99商品",
+          "price": "355.00",
+          "old_price": null,
+          "sort_order": 6
+        },
+        {
+          "denom": "港澳服儲值99.99商品",
+          "price": "710.00",
+          "old_price": null,
+          "sort_order": 7
+        },
+        {
+          "denom": "港澳服儲值199.99商品",
+          "price": "1456.00",
+          "old_price": null,
+          "sort_order": 8
+        }
+      ]
+    }
   ],
   "news": [
     {

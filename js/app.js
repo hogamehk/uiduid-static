@@ -188,7 +188,7 @@ function productCard(p, q) {
     var priceRow = first
         ? '<span class="price-now">' + money(first.price) + '</span>' + (first.old_price ? '<span class="price-old">' + money(first.old_price) + '</span>' : '')
         : '';
-    var href = p.slug === 'bitcash' ? 'bitcash.html' : (p.slug === 'lager' ? 'lager.html' : (p.slug === 'last-war-survival' ? 'last-war-survival.html' : (p.slug === 'sword-of-justice' ? 'sword-of-justice.html' : (p.slug === 'petit-planet' ? 'petit-planet.html' : (p.slug === 'sangokushi-senkiban' ? 'sangokushi-senkiban.html' : (p.slug === 'sd-gundam-g-generation-eternal' ? 'sd-gundam-g-generation-eternal.html' : (p.slug === 'kaixin-dou-yifan' ? 'kaixin-dou-yifan.html' : '#/product/' + encodeURIComponent(p.slug))))))));
+    var href = p.slug + '.html';
     return '<a href="' + href + '" class="card">' +
         '<div class="thumb ' + cls + '">' + img + '</div>' +
         '<div class="info"><div class="name">' + highlight(p.name, q) + '</div>' +
@@ -328,7 +328,7 @@ function renderDetail(slug) {
     }
     var notice = p.notice
         ? esc(p.notice).replace(/\n/g, '<br>')
-        : '<ul class="warn-list"><li>本商品為虛擬數位商品，一經交付不設退款及更換。</li><li>購買前請確認帳號、地區與平台是否正確。</li><li>發卡後請盡快領取並核對卡密或儲值資訊。</li><li>如遇訂單異常，請保留訂單編號並聯絡客服處理。</li><li>因個人填寫錯誤導致無法使用，本平台不負擔責任。</li></ul>';
+        : '<ul class="warn-list"><li>本商品為虛擬數位商品，一經交付不設退款及更換。</li><li>購買前請確認帳號、地區與平台是否正確。</li><li>發卡後請盡快領取並核對卡密或儲值資訊。</li><li>如遇訂單問題，請保留訂單資料並聯絡客服處理。</li><li>因個人填寫錯誤導致無法使用，本平台不負擔責任。</li></ul>';
 
     var related = products.filter(function (r) { return r.category_id === p.category_id && r.id !== p.id; }).slice(0, 4);
     var relSec = related.length ? '<section class="section"><div class="sec-head"><div class="sec-title">相關商品</div></div><div class="all-grid" style="padding:12px 14px;">' + related.map(function (r) { return productCard(r, ''); }).join('') + '</div></section>' : '';
@@ -341,7 +341,7 @@ function renderDetail(slug) {
         (minPrice !== null ? '<div class="detail-price"><span class="price-now">' + money(minPrice) + '</span></div>' : '') +
         '</div>' +
         '<form id="buyForm"><div class="detail-section"><div class="section-label">選擇面額</div><div class="plan-grid" id="planList">' + planGrid + '</div></div>' +
-        fold('商品介紹', p.description) + fold('使用指南', p.guide) +
+        fold('商品說明', p.description) + fold('儲值說明', p.guide) +
         '<div class="fold-card"><div class="fold-head"><div class="section-label">購買須知</div><button type="button" class="fold-toggle" hidden>更多</button></div><div class="fold-body"><div class="fold-inner">' + notice + '</div></div></div>' +
         '<div class="detail-bar"><div class="bar-pills" id="barPills"></div><div class="bar-bottom"><div class="bar-info">' +
         '<div class="bar-total-label">已選 <b id="kindsLabel">0</b> 種 · 共 <b id="qtyLabel">0</b> 件</div><div class="bar-total-price" id="totalPrice">HK$0</div></div>' +
@@ -422,7 +422,7 @@ var FAQ_GROUPS = [
         ['付款後多久會收到？', '我們會在確認收到款項並完成合理審核後盡快安排交付。具體時間視商品類型、平台狀況及審核情況而定，以聊天中確認的資訊為準。'],
         ['點數代碼如何發送？', '一般會透過你與我們溝通的原渠道發送代碼，或按你提供的遊戲 UID、區服及帳戶資料完成直充，並發送交付確認。請勿將代碼轉發、公開或交由他人使用。'],
         ['直充需要提供什麼？', '請提供正確的遊戲名稱、平台、帳戶／UID、伺服器、區服、角色名稱及商品面額等資料。資料錯誤可能導致充值錯誤或無法使用，相關損失由客戶自行承擔。'],
-        ['如何確認已交付？', '代碼類商品會發送代碼；直充會發送交付確認。請在收到後立即核驗，並在收到後 2 小時內透過原溝通渠道向我們提出異常。逾期未提出，視為交付無誤，但法律另有強制規定的除外。']
+        ['如何確認已交付？', '代碼類商品會發送代碼；直充會發送交付確認。請在收到後立即核驗，並在收到後 2 小時內透過原溝通渠道向我們提出疑問。逾期未提出，視為交付無誤，但法律另有強制規定的除外。']
     ]},
     { title: '三、售後與退款', items: [
         ['收到代碼後發現無效怎麼辦？', '請在收到後 2 小時內透過原溝通渠道聯絡我們，並提供訂單資訊、代碼及相關截圖。我們會按聊天記錄、付款記錄及交付記錄核實。如經核實確有錯誤或無效，且非因你提供資訊錯誤或自身原因所致，我們會按情況安排補發或退款。'],
@@ -483,9 +483,9 @@ var TERMS_BODY =
     '<p>網站：uiduid.store</p><p>營運方：HOGAME ONLINE ENTERTAINMENT LIMITED（火龍在線有限公司）（下稱「UIDUID」、「我們」或「我方」）</p><p class="updated">最後更新：2026 年 12 月 9 日</p>' +
     '<h3>1. 適用範圍與條款接受</h3><p>1.1 本條款適用於閣下透過 uiduid.store 展示的資訊，以及透過 WeChat、WhatsApp 或其他我方指定溝通渠道與我們溝通、下單並購買數碼點數、充值碼、遊戲點卡或直充服務（合稱「數碼商品」）的全部交易。</p><p>1.2 我方網站不要求註冊帳戶。閣下透過聊天工具與我們確認商品、價格、數量、接收帳戶等資訊，並完成付款，即表示閣下已閱讀、理解並同意本條款及聊天記錄中確認的交易細節。</p><p>1.3 如閣下不同意本條款，請在付款前明確提出並停止交易。閣下完成付款後，即視為接受本條款。</p><p>1.4 閣下聲明閣下已年滿 18 歲，或已達到閣下所在司法管轄區訂立合同的法定年齡，並有權進行相關交易。如閣下為未成年人，應在監護人同意及陪同下交易。</p>' +
     '<h3>2. 服務說明</h3><p>2.1 UIDUID 提供數碼商品的查詢、報價、收款與交付服務。數碼商品可能包括遊戲點數、平台充值碼、禮品碼、直充服務或其他虛擬權益，具體以聊天中確認的商品描述為準。</p><p>2.2 數碼商品並非現金、電子貨幣、存款、金融資產或可自由轉讓的投資工具，僅可在對應平台、帳戶、地區及規則允許的範圍內使用。我方不提供金融、投資、匯兌或支付服務。</p><p>2.3 商品可用性、面額、區域限制、兌換期限及使用規則以對應平台／發行方規則為準。我方在聊天中提供的商品說明不構成對第三方平台規則的替代。</p>' +
-    '<h3>3. 溝通渠道與訂單成立</h3><p>3.1 閣下可透過 WeChat、WhatsApp 或我方指定的其他渠道與我們溝通。請僅透過 uiduid.store 公佈的官方聯絡方式，或我方在官方聊天中確認的帳號進行交易。</p><p>3.2 訂單於下列條件全部滿足時成立：</p><p>（1）閣下透過聊天確認商品名稱、面額、數量、價格及接收帳戶／UID／區服等資訊；</p><p>（2）我方明確表示接受訂單並發送付款帳戶資訊；</p><p>（3）我方實際收到款項，且經合理審核無異常。</p><p>3.3 我方發送付款帳戶資訊不構成對未確認商品的要約。價格可能隨市場變動，以閣下付款前我方在聊天中確認的報價為準。</p><p>3.4 我方有權在合理懷疑交易存在欺詐、盜用支付工具、洗錢、錯誤標價、商品不可用或其他違法／違規情形時，拒絕、暫停或取消訂單。若款項已收到，我方將按合理方式退回已收款項（扣除已實際發生的第三方費用，如適用）。</p><p>3.5 付款帳戶僅以我方官方聊天渠道發送的為準。請警惕冒充 UIDUID 的帳號、連結或付款指令。因閣下向非官方帳戶付款造成的損失，我方不承擔責任。</p>' +
+    '<h3>3. 溝通渠道與訂單成立</h3><p>3.1 閣下可透過 WeChat、WhatsApp 或我方指定的其他渠道與我們溝通。請僅透過 uiduid.store 公佈的官方聯絡方式，或我方在官方聊天中確認的帳號進行交易。</p><p>3.2 訂單於下列條件全部滿足時成立：</p><p>（1）閣下透過聊天確認商品名稱、面額、數量、價格及接收帳戶／UID／區服等資訊；</p><p>（2）我方明確表示接受訂單並發送付款帳戶資訊；</p><p>（3）我方實際收到款項，且經合理審核通過。</p><p>3.3 我方發送付款帳戶資訊不構成對未確認商品的要約。價格可能隨市場變動，以閣下付款前我方在聊天中確認的報價為準。</p><p>3.4 我方有權在合理懷疑交易存在欺詐、盜用支付工具、洗錢、錯誤標價、商品不可用或其他違法／違規情形時，拒絕、暫停或取消訂單。若款項已收到，我方將按合理方式退回已收款項（扣除已實際發生的第三方費用，如適用）。</p><p>3.5 付款帳戶僅以我方官方聊天渠道發送的為準。請警惕冒充 UIDUID 的帳號、連結或付款指令。因閣下向非官方帳戶付款造成的損失，我方不承擔責任。</p>' +
     '<h3>4. 價格、付款與費用</h3><p>4.1 閣下應按我方在聊天中確認的金額和付款方式付款。付款帳戶名稱、幣種及到帳要求以我方發送的資訊為準。</p><p>4.2 閣下應確保付款帳戶為閣下本人合法有權使用的帳戶。因付款帳戶問題、銀行／支付機構風控、退款、拒付或跨境費用產生的責任和費用，由閣下承擔；因我方原因產生的除外。</p><p>4.3 如付款幣種、到帳金額與訂單不符，或我方收到可疑付款，我方有權暫緩交付並要求閣下補充說明或補足差額。</p>' +
-    '<h3>5. 交付與驗收</h3><p>5.1 數碼商品的交付方式包括：</p><p>（1）我方透過聊天工具向閣下發送點數代碼、充值碼或兌換碼；</p><p>（2）閣下提供接收帳戶、UID、區服等資訊，我方按該資訊完成直充，並向閣下發送交付確認；</p><p>（3）雙方在聊天中確認的其他方式。</p><p>5.2 交付以我方發出代碼、完成直充或發出交付確認資訊時視為完成。閣下應在收到後立即核驗，並在收到後 2 小時內透過原溝通渠道向我們提出異常。逾期未提出的，視為交付無誤，但法律另有強制規定的除外。</p><p>5.3 閣下有義務在付款前自行核對所有接收資訊，包括但不限於遊戲帳戶、UID、伺服器、區服、平台、商品面額、地區限制及兌換條件。因閣下提供資訊錯誤導致的充值錯誤、無法使用或損失，由閣下自行承擔。</p><p>5.4 代碼類商品一經發送，請勿轉發、公開或交由他人使用。因閣下洩露、轉發或被第三方騙取代碼造成的損失，我方不承擔責任。</p>' +
+    '<h3>5. 交付與驗收</h3><p>5.1 數碼商品的交付方式包括：</p><p>（1）我方透過聊天工具向閣下發送點數代碼、充值碼或兌換碼；</p><p>（2）閣下提供接收帳戶、UID、區服等資訊，我方按該資訊完成直充，並向閣下發送交付確認；</p><p>（3）雙方在聊天中確認的其他方式。</p><p>5.2 交付以我方發出代碼、完成直充或發出交付確認資訊時視為完成。閣下應在收到後立即核驗，並在收到後 2 小時內透過原溝通渠道向我們提出疑問。逾期未提出的，視為交付無誤，但法律另有強制規定的除外。</p><p>5.3 閣下有義務在付款前自行核對所有接收資訊，包括但不限於遊戲帳戶、UID、伺服器、區服、平台、商品面額、地區限制及兌換條件。因閣下提供資訊錯誤導致的充值錯誤、無法使用或損失，由閣下自行承擔。</p><p>5.4 代碼類商品一經發送，請勿轉發、公開或交由他人使用。因閣下洩露、轉發或被第三方騙取代碼造成的損失，我方不承擔責任。</p>' +
     '<h3>6. 退款與不可退款情形</h3><p>6.1 鑑於數碼商品一經交付即不可撤回，除本條款明確允許的情形外，已交付訂單原則上不設退款。</p><p>6.2 以下情形不退款：</p><p>（1）閣下提供的接收帳戶、UID、伺服器、區服、平台、地區或商品類型有誤，導致點數充入錯誤帳戶或無法使用；</p><p>（2）點數代碼、充值碼或兌換碼已被閣下查看、複製、轉發或使用（即使尚未兌換）；</p><p>（3）閣下因遊戲內結果、抽獎結果、帳戶問題、平台封禁或第三方規則變化而不滿意；</p><p>（4）閣下購買後改變主意、重複購買或誤購；</p><p>（5）閣下遭遇第三方詐騙並將代碼轉發給他人；</p><p>（6）商品已按閣下確認的資訊完成直充。</p><p>6.3 可申請退款或補發的有限情形包括：</p><p>（1）閣下付款後未收到任何數碼商品或交付確認；</p><p>（2）經我方合理核驗，交付的代碼／點數確有錯誤或無效，且非因閣下提供資訊錯誤或閣下自身原因所致；</p><p>（3）我方取消訂單且無法交付。</p><p>退款或補發須經我方核驗聊天記錄、付款記錄及交付記錄後決定。我方保留合理審核權；符合退款條件的，將按原付款路徑或雙方合理同意的方式處理。</p><p>6.4 退款處理時間受銀行、支付機構及跨境結算影響，我方不承諾具體到帳時間。</p>' +
     '<h3>7. 禁止惡意拒付與欺詐</h3><p>7.1 閣下明確同意：不得在已收到有效數碼商品或代碼後，以「未收到商品」「商品不符」等不實理由向銀行、支付機構發起拒付（chargeback）、爭議或撤銷付款。</p><p>7.2 如發生拒付或爭議，我方有權保留並提交聊天記錄、報價確認、付款記錄、代碼發送記錄、直充記錄及交付確認等證據進行抗辯。經核實屬於惡意拒付或欺詐的，我方有權拒絕後續交易，並視情況向支付機構、平台或執法機構報告。</p><p>7.3 閣下理解並同意，在無網站註冊帳戶的社交渠道交易中，聊天記錄中的商品確認、付款確認及交付記錄將作為交易授權和履行的重要證據。</p>' +
     '<h3>8. 用戶義務與禁止行為</h3><p>8.1 閣下應提供真實、準確、合法的資訊，並保證閣下對用於接收數碼商品的帳戶／平台擁有合法使用權。</p><p>8.2 閣下不得利用 UIDUID 從事任何違法、欺詐、洗錢、盜用支付工具、侵犯他人權益或違反第三方平台規則的行為。</p><p>8.3 閣下不得對 UIDUID 網站、聊天系統、支付流程進行攻擊、干擾、逆向工程或試圖繞過安全措施。</p><p>8.4 未經我方書面同意，閣下不得以 UIDUID 名義進行轉售、代理、招商或作出任何承諾。</p>' +
@@ -769,26 +769,12 @@ function route() {
     if (p.length === 0) { renderHome(); setActiveTab('home'); }
     else if (p[0] === 'products' && p.length === 1) { renderList(r.query); setActiveTab('products'); }
     else if (p[0] === 'product' && p.length === 2) {
-        if (decodeURIComponent(p[1]) === 'bitcash') { location.replace('bitcash.html'); return; }
-        if (decodeURIComponent(p[1]) === 'lager') { location.replace('lager.html'); return; }
-        if (decodeURIComponent(p[1]) === 'last-war-survival') { location.replace('last-war-survival.html'); return; }
-        if (decodeURIComponent(p[1]) === 'sword-of-justice') { location.replace('sword-of-justice.html'); return; }
-        if (decodeURIComponent(p[1]) === 'petit-planet') { location.replace('petit-planet.html'); return; }
-        if (decodeURIComponent(p[1]) === 'sangokushi-senkiban') { location.replace('sangokushi-senkiban.html'); return; }
-        if (decodeURIComponent(p[1]) === 'sd-gundam-g-generation-eternal') { location.replace('sd-gundam-g-generation-eternal.html'); return; }
-        if (decodeURIComponent(p[1]) === 'kaixin-dou-yifan') { location.replace('kaixin-dou-yifan.html'); return; }
-        renderDetail(decodeURIComponent(p[1])); setActiveTab('products');
+        location.replace(decodeURIComponent(p[1]) + '.html');
+        return;
     }
     else if (p[0] === 'products' && p.length === 2) {
-        if (decodeURIComponent(p[1]) === 'bitcash') { location.replace('bitcash.html'); return; }
-        if (decodeURIComponent(p[1]) === 'lager') { location.replace('lager.html'); return; }
-        if (decodeURIComponent(p[1]) === 'last-war-survival') { location.replace('last-war-survival.html'); return; }
-        if (decodeURIComponent(p[1]) === 'sword-of-justice') { location.replace('sword-of-justice.html'); return; }
-        if (decodeURIComponent(p[1]) === 'petit-planet') { location.replace('petit-planet.html'); return; }
-        if (decodeURIComponent(p[1]) === 'sangokushi-senkiban') { location.replace('sangokushi-senkiban.html'); return; }
-        if (decodeURIComponent(p[1]) === 'sd-gundam-g-generation-eternal') { location.replace('sd-gundam-g-generation-eternal.html'); return; }
-        if (decodeURIComponent(p[1]) === 'kaixin-dou-yifan') { location.replace('kaixin-dou-yifan.html'); return; }
-        renderDetail(decodeURIComponent(p[1])); setActiveTab('products');
+        location.replace(decodeURIComponent(p[1]) + '.html');
+        return;
     }
     else if (p[0] === 'news' && p.length === 1) { renderNewsList(); setActiveTab(''); }
     else if (p[0] === 'news' && p.length === 2) { renderNewsShow(p[1]); setActiveTab(''); }
@@ -799,6 +785,8 @@ function route() {
     else if (p[0] === 'terms') { staticPage('服務與交易條款', 'seo_terms_title', 'seo_terms_desc', TERMS_BODY); setActiveTab(''); }
     else if (p[0] === 'about') { staticPage('關於我們', 'seo_about_title', 'seo_about_desc', ABOUT_BODY); setActiveTab(''); }
     else { render404(); setActiveTab(''); }
+    var catalog = document.getElementById('seoProductCatalog');
+    if (catalog) catalog.hidden = p.length !== 0;
 }
 
 function bindSidebar() {
@@ -815,7 +803,7 @@ function boot() {
     document.getElementById('sideLogo').textContent = siteName;
     document.getElementById('siteLogo').src = logoUrl;
     var year = new Date().getFullYear();
-    document.getElementById('footerDisclaimer').innerHTML = '本網站為獨立第三方服務商，與所有遊戲開發商及平台官方均無隸屬關係。<br>© ' + year + ' ' + esc(setting('company', '')) + '. 版權所有。';
+    document.getElementById('footerDisclaimer').innerHTML = '本網站與所有遊戲開發商及平台官方均無隸屬關係。<br>© ' + year + ' ' + esc(setting('company', '')) + '. 版權所有。';
     buildSideNav();
     bindSidebar();
     syncBadge();
