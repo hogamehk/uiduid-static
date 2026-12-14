@@ -189,7 +189,7 @@ window.SITE = {
         },
         {
           "denom": "Apple Gift Card100美元",
-          "price": "915.00",
+          "price": "887.00",
           "old_price": null,
           "sort_order": 6
         },
@@ -231,7 +231,7 @@ window.SITE = {
         },
         {
           "denom": "iTunes Gift Card100美元",
-          "price": "915.00",
+          "price": "887.00",
           "old_price": null,
           "sort_order": 13
         }
